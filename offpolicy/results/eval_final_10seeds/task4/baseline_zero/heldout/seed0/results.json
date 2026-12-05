@@ -1,0 +1,124 @@
+{
+ "task_suite": "libero_spatial",
+ "seed": 0,
+ "checkpoint_dir": "/scratch/mganapa3/octo_runs/libero_spatial_octo_small",
+ "checkpoint_step": 50000,
+ "window_size": 1,
+ "action_horizon": 4,
+ "exec_horizon": 4,
+ "num_trials_per_task": 15,
+ "max_steps": 220,
+ "num_settle_steps": 10,
+ "resolution": 256,
+ "image_transform": "rot180",
+ "started": "2026-11-23T00:35:37.005632",
+ "tasks": {
+  "4": {
+   "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "successes": 3,
+   "trials": 15,
+   "success_rate": 0.2,
+   "episodes": [
+    {
+     "trial": 3,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 115
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 117
+    },
+    {
+     "trial": 9,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 14,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 18,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 20,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 27,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 159
+    },
+    {
+     "trial": 32,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 34,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 38,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 40,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 45,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 46,
+     "success": false,
+     "steps": 220
+    }
+   ]
+  }
+ },
+ "overall_success_rate": 0.2,
+ "overall_successes": 3,
+ "overall_trials": 15,
+ "finished": "2026-11-23T00:36:19.635805",
+ "wall_time_s": 42.630141258239746,
+ "residual": {
+  "mode": "zero_residual",
+  "deterministic_residual": true,
+  "action_scale": 0.1,
+  "scenes": "heldout",
+  "split": "/scratch/mganapa3/octo_libero/residual/split.json",
+  "split_generated": false,
+  "residual_dims": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "fixture_state": true,
+  "privileged_state_note": "FX variant: state includes top-drawer slide + cabinet base xyz"
+ }
+}

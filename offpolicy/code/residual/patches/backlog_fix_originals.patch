@@ -1,0 +1,24 @@
+# Backlog fix for the ORIGINAL vec_env.py and octo_batch_server.py (NOT APPLIED; awaiting the user). Apply from residual/:
+#   patch -p1 < patches/backlog_fix_originals.patch     (dry run: patch -p1 --dry-run < ...)
+--- a/vec_env.py	2026-11-22 17:47:52.387599830 -0700
++++ b/vec_env.py	2026-11-22 17:47:52.420600026 -0700
+@@ -38,7 +38,7 @@
+         self.rng = np.random.default_rng([seed, task_id, 12345])
+         self.device = torch.device(device)
+         os.environ.setdefault("RESFIT_AUTHKEY", f"resfit-{os.getpid()}-{np.random.randint(1 << 30)}")
+-        self.listener = Listener(("localhost", 0), authkey=os.environ["RESFIT_AUTHKEY"].encode())
++        self.listener = Listener(("localhost", 0), backlog=128, authkey=os.environ["RESFIT_AUTHKEY"].encode())  # backlog fix (default 1 drops simultaneous connects)
+         port = self.listener.address[1]
+         log_dir = log_dir or os.path.join(HERE, "logs")
+         os.makedirs(log_dir, exist_ok=True)
+--- a/octo_batch_server.py	2026-11-22 17:47:52.388599835 -0700
++++ b/octo_batch_server.py	2026-11-22 17:47:52.420600026 -0700
+@@ -169,7 +169,7 @@
+     c.send(reply)
+ 
+ 
+-listener = Listener(("localhost", args.port), authkey=args.authkey.encode())
++listener = Listener(("localhost", args.port), backlog=128, authkey=args.authkey.encode())  # backlog fix (default 1)
+ threading.Thread(target=accept_loop, args=(listener,), daemon=True).start()
+ print(f"[server] READY on localhost:{args.port}", flush=True)
+ while not stop.is_set():

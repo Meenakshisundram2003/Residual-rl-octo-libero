@@ -1,0 +1,87 @@
+JobID|JobName|State|Start|End|Elapsed|ElapsedRaw|AllocTRES|NodeList
+2049061|res_eval|COMPLETED|2026-11-19T12:38:36|2026-11-19T12:48:09|00:09:33|573|billing=64,cpu=20,energy=1156835,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg035
+2049062|res_eval|COMPLETED|2026-11-19T12:42:13|2026-11-19T12:51:29|00:09:16|556|billing=64,cpu=20,energy=914480,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg024
+2049063|res_eval|COMPLETED|2026-11-19T12:42:13|2026-11-19T12:50:25|00:08:12|492|billing=64,cpu=20,energy=929266,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg239
+2058569|res_eval|CANCELLED by 3349881|None|2026-11-19T14:05:23|00:00:00|0||None assigned
+2058570|res_eval|CANCELLED by 3349881|None|2026-11-19T14:05:23|00:00:00|0||None assigned
+2058571|res_eval|CANCELLED by 3349881|None|2026-11-19T14:05:23|00:00:00|0||None assigned
+2058572|res_ppo|CANCELLED by 3349881|None|2026-11-19T14:05:23|00:00:00|0||None assigned
+2059493|res_ppo|COMPLETED|2026-11-19T17:36:48|2026-11-19T21:21:17|03:44:29|13469|billing=64,cpu=20,energy=16332121,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg003
+2059494|res_ppo|COMPLETED|2026-11-20T03:21:23|2026-11-20T07:05:45|03:44:22|13462|billing=64,cpu=20,energy=24761587,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg007
+2059495|res_ppo|CANCELLED by 3349881|None|2026-11-20T13:04:03|00:00:00|0||None assigned
+2059499|res_eval|CANCELLED by 3349881|None|2026-11-19T16:03:48|00:00:00|0||None assigned
+2059500|res_eval|CANCELLED by 3349881|None|2026-11-19T16:03:48|00:00:00|0||None assigned
+2059501|res_eval|CANCELLED by 3349881|None|2026-11-19T16:03:48|00:00:00|0||None assigned
+2067137|res_ppo|CANCELLED by 3349881|2026-11-19T17:36:48|2026-11-19T20:43:17|03:06:29|11189|billing=64,cpu=20,energy=24867326,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg239
+2067465|res_eval|COMPLETED|2026-11-19T17:43:27|2026-11-19T17:54:45|00:11:18|678|billing=64,cpu=20,energy=1235872,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg002
+2067467|res_eval|COMPLETED|2026-11-19T17:43:27|2026-11-19T17:54:02|00:10:35|635|billing=64,cpu=20,energy=982046,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg018
+2076298|res_ppo|COMPLETED|2026-11-20T03:21:23|2026-11-20T07:05:37|03:44:14|13454|billing=64,cpu=20,energy=24951346,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg024
+2076299|res_ppo|CANCELLED by 3349881|None|2026-11-20T13:04:03|00:00:00|0||None assigned
+2096113|res_eval|CANCELLED by 3349881|None|2026-11-20T13:04:03|00:00:00|0||None assigned
+2096114|res_eval|CANCELLED by 3349881|None|2026-11-20T13:04:03|00:00:00|0||None assigned
+2119248|res_ppo|FAILED|2026-11-20T13:04:50|2026-11-20T13:14:08|00:09:18|558|billing=54,cpu=20,energy=473720,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg048
+2119249|res_ppo|FAILED|2026-11-20T13:15:17|2026-11-20T13:16:06|00:00:49|49|billing=54,cpu=20,energy=38870,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg048
+2119250|res_ppo|CANCELLED by 3349881|None|2026-11-20T13:16:29|00:00:00|0||None assigned
+2119251|res_ppo|FAILED|2026-11-20T13:04:50|2026-11-20T13:14:09|00:09:19|559|billing=54,cpu=20,energy=639921,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg049
+2119252|res_ppo|FAILED|2026-11-20T13:15:17|2026-11-20T13:16:01|00:00:44|44|billing=54,cpu=20,energy=46735,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg049
+2119253|res_ppo|CANCELLED by 3349881|None|2026-11-20T13:16:29|00:00:00|0||None assigned
+2119255|res_eval|FAILED|2026-11-20T13:04:50|2026-11-20T13:13:00|00:08:10|490|billing=64,cpu=20,energy=1079615,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg035
+2119256|res_eval|FAILED|2026-11-20T13:04:50|2026-11-20T13:13:00|00:08:10|490|billing=64,cpu=20,energy=593348,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg023
+2119788|res_ppo|FAILED|2026-11-20T13:18:58|2026-11-20T13:19:48|00:00:50|50|billing=54,cpu=20,energy=38804,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg048
+2119789|res_ppo|FAILED|2026-11-20T13:20:37|2026-11-20T13:21:21|00:00:44|44|billing=54,cpu=20,energy=43387,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg048
+2119790|res_ppo|CANCELLED by 3349881|2026-11-20T13:22:16|2026-11-20T13:22:55|00:00:39|39|billing=54,cpu=20,energy=46475,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg048
+2119791|res_ppo|FAILED|2026-11-20T13:18:58|2026-11-20T13:19:47|00:00:49|49|billing=54,cpu=20,energy=54046,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg049
+2119792|res_ppo|FAILED|2026-11-20T13:20:37|2026-11-20T13:21:21|00:00:44|44|billing=54,cpu=20,energy=55445,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg049
+2119793|res_ppo|CANCELLED by 3349881|2026-11-20T13:22:16|2026-11-20T13:22:55|00:00:39|39|billing=54,cpu=20,energy=41990,gres/gpu:a100.20gb=1,gres/gpu=1,mem=64G,node=1|sg049
+2119805|res_eval|FAILED|2026-11-20T13:18:58|2026-11-20T13:19:37|00:00:39|39|billing=64,cpu=20,energy=99807,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg239
+2119806|res_eval|FAILED|2026-11-20T13:20:37|2026-11-20T13:21:06|00:00:29|29|billing=64,cpu=20,energy=43940,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg011
+2120159|res_ppo|COMPLETED|2026-11-20T13:25:51|2026-11-20T17:02:28|03:36:37|12997|billing=64,cpu=20,energy=13399209,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg003
+2120160|res_ppo|COMPLETED|2026-11-20T17:03:46|2026-11-20T20:32:49|03:29:03|12543|billing=64,cpu=20,energy=16441571,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg003
+2120161|res_ppo|COMPLETED|2026-11-20T20:34:29|2026-11-20T20:41:35|00:07:06|426|billing=64,cpu=20,energy=557535,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg003
+2120162|res_ppo|COMPLETED|2026-11-20T13:25:51|2026-11-20T17:02:41|03:36:50|13010|billing=64,cpu=20,energy=26117962,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg041
+2120163|res_ppo|COMPLETED|2026-11-20T17:03:46|2026-11-20T20:44:18|03:40:32|13232|billing=64,cpu=20,energy=26534545,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg041
+2120164|res_ppo|COMPLETED|2026-11-20T20:46:40|2026-11-21T00:26:07|03:39:27|13167|billing=64,cpu=20,energy=21347973,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg003
+2120165|res_ppo|COMPLETED|2026-11-21T00:26:22|2026-11-21T00:45:24|00:19:02|1142|billing=64,cpu=20,energy=1663310,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg003
+2120166|res_eval|COMPLETED|2026-11-20T13:27:44|2026-11-20T13:38:06|00:10:22|622|billing=64,cpu=20,energy=1298565,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg035
+2120167|res_eval|COMPLETED|2026-11-20T13:31:35|2026-11-20T13:40:58|00:09:23|563|billing=64,cpu=20,energy=764913,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg018
+2170309|res_eval|COMPLETED|2026-11-21T09:07:42|2026-11-21T09:21:59|00:14:17|857|billing=64,cpu=20,energy=1387548,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg046
+2170310|res_eval|COMPLETED|2026-11-21T09:07:42|2026-11-21T09:20:49|00:13:07|787|billing=64,cpu=20,energy=845384,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg012
+2170311|res_eval|COMPLETED|2026-11-21T09:07:42|2026-11-21T09:23:13|00:15:31|931|billing=64,cpu=20,energy=1004600,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg012
+2170312|res_eval|COMPLETED|2026-11-21T09:07:42|2026-11-21T09:23:16|00:15:34|934|billing=64,cpu=20,energy=1763320,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg017
+2172152|res_eval|FAILED|2026-11-21T10:00:51|2026-11-21T10:00:56|00:00:05|5|billing=64,cpu=20,energy=35685,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg007
+2172153|res_eval|FAILED|2026-11-21T10:00:51|2026-11-21T10:00:56|00:00:05|5|billing=64,cpu=20,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg005
+2172154|res_eval|FAILED|2026-11-21T10:00:51|2026-11-21T10:00:56|00:00:05|5|billing=64,cpu=20,energy=7020,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg005
+2172864|res_ppo|COMPLETED|2026-11-21T10:26:10|2026-11-21T14:08:45|03:42:35|13355|billing=64,cpu=20,energy=28622836,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg002
+2172865|res_ppo|COMPLETED|2026-11-21T14:12:17|2026-11-21T17:54:44|03:42:27|13347|billing=64,cpu=20,energy=19259191,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg047
+2172866|res_ppo|CANCELLED by 3349881|2026-11-21T17:55:33|2026-11-21T18:35:34|00:40:01|2401|billing=64,cpu=20,energy=3776774,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg047
+2172870|res_eval|COMPLETED|2026-11-21T10:26:10|2026-11-21T10:54:11|00:28:01|1681|billing=64,cpu=20,energy=3440662,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg025
+2173600|res_eval|COMPLETED|2026-11-21T10:51:10|2026-11-21T11:02:18|00:11:08|668|billing=64,cpu=20,energy=985751,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg035
+2173601|res_eval|COMPLETED|2026-11-21T10:51:10|2026-11-21T11:03:51|00:12:41|761|billing=64,cpu=20,energy=902525,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg040
+2174782|res_eval|COMPLETED|2026-11-21T11:27:41|2026-11-21T11:34:40|00:06:59|419|billing=64,cpu=20,energy=802457,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg039
+2174783|res_eval|COMPLETED|2026-11-21T11:27:41|2026-11-21T11:34:53|00:07:12|432|billing=64,cpu=20,energy=738985,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg235
+2175111|replay|COMPLETED|2026-11-21T11:37:14|2026-11-21T11:40:05|00:02:51|171|billing=44,cpu=8,energy=254897,gres/gpu:a100=1,gres/gpu=1,mem=32G,node=1|sg027
+2204338|res_eval|COMPLETED|2026-11-21T18:38:53|2026-11-21T19:10:28|00:31:35|1895|billing=64,cpu=20,energy=2043814,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg005
+2204668|res_eval|COMPLETED|2026-11-21T18:47:55|2026-11-21T19:11:34|00:23:39|1419|billing=64,cpu=20,energy=2816566,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg001
+2204669|res_eval|COMPLETED|2026-11-21T18:53:12|2026-11-21T19:16:04|00:22:52|1372|billing=64,cpu=20,energy=2513308,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg007
+2204674|res_ppo|COMPLETED|2026-11-21T18:53:12|2026-11-21T22:29:32|03:36:20|12980|billing=64,cpu=20,energy=16128320,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg029
+2204675|res_ppo|COMPLETED|2026-11-21T22:29:44|2026-11-22T02:11:41|03:41:57|13317|billing=64,cpu=20,energy=17152227,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg029
+2204676|res_ppo|COMPLETED|2026-11-22T02:11:47|2026-11-22T02:18:46|00:06:59|419|billing=64,cpu=20,energy=991734,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg237
+2204677|res_ppo|COMPLETED|2026-11-21T18:53:12|2026-11-21T22:29:13|03:36:01|12961|billing=64,cpu=20,energy=19200931,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg047
+2204678|res_ppo|COMPLETED|2026-11-21T22:29:44|2026-11-22T02:13:14|03:43:30|13410|billing=64,cpu=20,energy=16445855,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg047
+2204679|res_ppo|COMPLETED|2026-11-22T02:15:57|2026-11-22T03:42:59|01:27:02|5222|billing=64,cpu=20,energy=6986939,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg029
+2205845|res_eval|COMPLETED|2026-11-21T19:21:32|2026-11-21T19:27:26|00:05:54|354|billing=64,cpu=20,energy=572939,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg035
+2205849|res_eval|COMPLETED|2026-11-21T19:21:32|2026-11-21T19:28:58|00:07:26|446|billing=64,cpu=20,energy=593807,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg004
+2242880|res_eval|COMPLETED|2026-11-22T08:46:19|2026-11-22T09:18:44|00:32:25|1945|billing=64,cpu=20,energy=3396769,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg007
+2242881|res_eval|COMPLETED|2026-11-22T08:46:19|2026-11-22T09:16:16|00:29:57|1797|billing=64,cpu=20,energy=2495855,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg034
+2243531|res_eval|COMPLETED|2026-11-22T09:31:52|2026-11-22T10:00:30|00:28:38|1718|billing=64,cpu=20,energy=3166660,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg007
+2243841|res_ppo|FAILED|2026-11-22T10:05:19|2026-11-22T10:06:52|00:01:33|93|billing=64,cpu=20,energy=195682,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg007
+2243842|res_ppo|FAILED|2026-11-22T10:06:56|2026-11-22T10:07:17|00:00:21|21|billing=64,cpu=20,energy=71500,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg038
+2243843|res_ppo|FAILED|2026-11-22T10:07:44|2026-11-22T10:08:05|00:00:21|21|billing=64,cpu=20,energy=51317,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg038
+2243862|res_eval|COMPLETED|2026-11-22T10:08:32|2026-11-22T10:13:23|00:04:51|291|billing=64,cpu=20,energy=471737,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg038
+2243863|res_eval|COMPLETED|2026-11-22T10:11:41|2026-11-22T10:19:26|00:07:45|465|billing=64,cpu=20,energy=948350,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg028
+2244031|res_ppo|COMPLETED|2026-11-22T10:35:42|2026-11-22T14:11:54|03:36:12|12972|billing=64,cpu=20,energy=26629970,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg002
+2244033|res_ppo|COMPLETED|2026-11-22T14:12:56|2026-11-22T17:54:14|03:41:18|13278|billing=64,cpu=20,energy=24006374,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg002
+2244034|res_ppo|COMPLETED|2026-11-22T17:56:46|2026-11-22T19:00:48|01:04:02|3842|billing=64,cpu=20,energy=7906866,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg004
+2265719|res_eval|COMPLETED|2026-11-22T19:00:48|2026-11-22T19:31:34|00:30:46|1846|billing=64,cpu=20,energy=3928811,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg004
+2267844|res_eval|COMPLETED|2026-11-22T21:18:51|2026-11-22T21:29:17|00:10:26|626|billing=64,cpu=20,energy=1260996,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg034
+2267845|res_eval|COMPLETED|2026-11-22T21:18:51|2026-11-22T21:30:23|00:11:32|692|billing=64,cpu=20,energy=1565455,gres/gpu:a100=1,gres/gpu=1,mem=64G,node=1|sg237

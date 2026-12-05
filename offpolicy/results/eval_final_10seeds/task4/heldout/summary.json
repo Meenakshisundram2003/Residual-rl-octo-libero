@@ -1,0 +1,76 @@
+{
+ "task_id": 4,
+ "scenes": "heldout",
+ "seeds": {
+  "0": {
+   "successes": 13,
+   "trials": 15,
+   "success_rate": 0.8666666666666667
+  },
+  "1": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  },
+  "2": {
+   "successes": 15,
+   "trials": 15,
+   "success_rate": 1.0
+  },
+  "3": {
+   "successes": 14,
+   "trials": 15,
+   "success_rate": 0.9333333333333333
+  },
+  "4": {
+   "successes": 15,
+   "trials": 15,
+   "success_rate": 1.0
+  },
+  "5": {
+   "successes": 14,
+   "trials": 15,
+   "success_rate": 0.9333333333333333
+  },
+  "6": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  },
+  "7": {
+   "successes": 13,
+   "trials": 15,
+   "success_rate": 0.8666666666666667
+  },
+  "8": {
+   "successes": 14,
+   "trials": 15,
+   "success_rate": 0.9333333333333333
+  },
+  "9": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  }
+ },
+ "mode": "residual",
+ "ckpt": "/scratch/mganapa3/octo_libero/residual/runs/task4_fx_seed0/final.pt",
+ "global_step": 300000,
+ "deterministic_residual": true,
+ "action_scale": 0.1,
+ "split": "/scratch/mganapa3/octo_libero/residual/split.json",
+ "split_generated": false,
+ "residual_dims": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0
+ ],
+ "fixture_state": true,
+ "privileged_state_note": "FX variant: state includes top-drawer slide + cabinet base xyz",
+ "mean_success_rate": 0.8933333333333333,
+ "std_over_seeds": 0.07825251938515114
+}

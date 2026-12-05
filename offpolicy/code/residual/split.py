@@ -1,0 +1,119 @@
+"""Train / held-out split of LIBERO init-state indices, one split per task.  [OURS] (not part of ResFiT)
+
+The teammate's PPO residual used 35 training scenes and 15 held-out scenes per task; to stay comparable we load THEIR
+split from split.json. If no split.json exists we generate one with a fixed seed, mark it "generated": true and print it
+so it can be shared. Training/eval scripts refuse a generated split unless explicitly allowed (allow_generated=True).
+
+Accepted split.json layouts (keys are task indices as strings, 0-based):
+    {"tasks": {"9": {"train": [...], "heldout": [...]}, ...}, ...}      <- what we write; also the teammate's file
+                                                                           (teammate_split.json: + "seed", "n_heldout")
+    {"9": {"train": [...], "heldout": [...]}, ...}
+    {"9": {"heldout": [...]}}  or  {"9": [...]}                         <- held-out only; train = complement
+Held-out key aliases: heldout, held_out, test, val, eval.
+Explicit "train" / held-out lists are used EXACTLY as given (same order, no re-sorting); only a derived train complement is
+sorted. Top-level "n_train" / "n_heldout", if present, are checked against every task's lists.
+
+Usage:
+    python split.py [--split residual/split.json] [--tasks 4,7,9] [--seed 0] [--n_train 35] [--n_heldout 15]
+        -> loads (and validates) the file if it exists, else generates + saves it; prints the split either way.
+"""
+import argparse
+import json
+import os
+import sys
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_SPLIT = os.path.join(HERE, "split.json")
+N_INIT_STATES = 50  # LIBERO provides 50 fixed init states per task (verified: get_task_init_states -> (50, 92))
+HELDOUT_KEYS = ("heldout", "held_out", "test", "val", "eval")
+
+
+def _task_entry(entry, n_init):
+    if isinstance(entry, list):
+        heldout, train = sorted(int(i) for i in entry), None
+    else:
+        hk = [k for k in HELDOUT_KEYS if k in entry]
+        if len(hk) != 1:
+            raise ValueError(f"split entry needs exactly one held-out key from {HELDOUT_KEYS}, got keys {list(entry)}")
+        heldout = [int(i) for i in entry[hk[0]]]  # as given (no re-sorting)
+        train = [int(i) for i in entry["train"]] if "train" in entry else None  # as given (no re-sorting)
+    if train is None:
+        train = sorted(set(range(n_init)) - set(heldout))
+    return {"train": train, "heldout": heldout}
+
+
+def validate(split, n_init=N_INIT_STATES, n_train=None, n_heldout=None):
+    for t, e in split["tasks"].items():
+        tr, ho = e["train"], e["heldout"]
+        assert len(set(tr)) == len(tr) and len(set(ho)) == len(ho), f"task {t}: duplicate indices"
+        assert not set(tr) & set(ho), f"task {t}: train and held-out overlap: {sorted(set(tr) & set(ho))}"
+        assert all(0 <= i < n_init for i in tr + ho), f"task {t}: index outside 0..{n_init - 1}"
+        if n_train is not None:
+            assert len(tr) == n_train, f"task {t}: {len(tr)} train scenes, expected {n_train}"
+        if n_heldout is not None:
+            assert len(ho) == n_heldout, f"task {t}: {len(ho)} held-out scenes, expected {n_heldout}"
+    return split
+
+
+def load_split(path=DEFAULT_SPLIT, n_init=N_INIT_STATES):
+    raw = json.load(open(path))
+    tasks_raw = raw["tasks"] if "tasks" in raw else {k: v for k, v in raw.items() if k.isdigit()}
+    split = {k: v for k, v in raw.items() if k != "tasks" and not k.isdigit()}
+    split["tasks"] = {str(int(t)): _task_entry(e, n_init) for t, e in tasks_raw.items()}
+    split.setdefault("generated", False)
+    split["path"] = os.path.abspath(path)
+    # declared sizes (e.g. the teammate's top-level "n_heldout") must match every task
+    return validate(split, n_init, n_train=raw.get("n_train"), n_heldout=raw.get("n_heldout"))
+
+
+def generate_split(tasks, seed=0, n_train=35, n_heldout=15, n_init=N_INIT_STATES):
+    assert n_train + n_heldout <= n_init
+    out = {"generated": True, "seed": seed, "n_train": n_train, "n_heldout": n_heldout, "n_init_states": n_init,
+           "generator": f"residual/split.py --seed {seed} --n_train {n_train} --n_heldout {n_heldout} "
+                        f"(per task: numpy default_rng([seed, task]).permutation(n_init); first n_heldout = held-out)",
+           "tasks": {}}
+    for t in tasks:
+        perm = np.random.default_rng([seed, int(t)]).permutation(n_init)
+        out["tasks"][str(int(t))] = {"train": sorted(int(i) for i in perm[n_heldout:n_heldout + n_train]),
+                                     "heldout": sorted(int(i) for i in perm[:n_heldout])}
+    return validate(out, n_init, n_train, n_heldout)
+
+
+def get_task_split(task_id, path=DEFAULT_SPLIT, allow_generated=False):
+    """(train, heldout, split_dict) for one task. Raises if missing, or if generated and not allowed."""
+    split = load_split(path)
+    if split.get("generated") and not allow_generated:
+        raise RuntimeError(f"{path} was GENERATED by split.py (not the teammate's split). Pass allow_generated / "
+                           f"ALLOW_GENERATED_SPLIT=1 to use it anyway.")
+    if str(task_id) not in split["tasks"]:
+        raise KeyError(f"task {task_id} not in {path} (has {sorted(split['tasks'])})")
+    e = split["tasks"][str(task_id)]
+    return e["train"], e["heldout"], split
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--split", default=DEFAULT_SPLIT)
+    p.add_argument("--tasks", default="4,7,9")
+    p.add_argument("--seed", type=int, default=0)
+    p.add_argument("--n_train", type=int, default=35)
+    p.add_argument("--n_heldout", type=int, default=15)
+    a = p.parse_args()
+    if os.path.exists(a.split):
+        split = load_split(a.split)
+        print(f"[split] loaded {a.split} (generated={split['generated']})")
+    else:
+        split = generate_split([int(t) for t in a.tasks.split(",")], a.seed, a.n_train, a.n_heldout)
+        json.dump(split, open(a.split, "w"), indent=1)
+        print(f"[split] {a.split} did not exist -> GENERATED with seed {a.seed} and saved. Share it, or replace it "
+              f"with the teammate's split.")
+    for t, e in sorted(split["tasks"].items(), key=lambda kv: int(kv[0])):
+        print(f"  task {t}: train ({len(e['train'])}) = {e['train']}")
+        print(f"  task {t}: held-out ({len(e['heldout'])}) = {e['heldout']}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

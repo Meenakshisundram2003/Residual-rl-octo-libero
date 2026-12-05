@@ -1,0 +1,2646 @@
+{
+ "task_suite": "libero_spatial",
+ "seed": 0,
+ "checkpoint_dir": "/scratch/mganapa3/octo_runs/libero_spatial_octo_small",
+ "checkpoint_step": 50000,
+ "window_size": 1,
+ "action_horizon": 4,
+ "exec_horizon": 4,
+ "num_trials_per_task": 50,
+ "max_steps": 220,
+ "num_settle_steps": 10,
+ "resolution": 256,
+ "image_transform": "rot180",
+ "started": "2026-10-26T01:21:06.716215",
+ "tasks": {
+  "0": {
+   "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "successes": 43,
+   "trials": 50,
+   "success_rate": 0.86,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 1,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 87
+    },
+    {
+     "trial": 4,
+     "success": true,
+     "steps": 77
+    },
+    {
+     "trial": 5,
+     "success": true,
+     "steps": 71
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 70
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 81
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 82
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 77
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 74
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 76
+    },
+    {
+     "trial": 13,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 14,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 70
+    },
+    {
+     "trial": 16,
+     "success": true,
+     "steps": 79
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 67
+    },
+    {
+     "trial": 18,
+     "success": true,
+     "steps": 73
+    },
+    {
+     "trial": 19,
+     "success": true,
+     "steps": 82
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 75
+    },
+    {
+     "trial": 21,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 23,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 24,
+     "success": true,
+     "steps": 70
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 70
+    },
+    {
+     "trial": 26,
+     "success": true,
+     "steps": 84
+    },
+    {
+     "trial": 27,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 68
+    },
+    {
+     "trial": 29,
+     "success": true,
+     "steps": 74
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 79
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 81
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 100
+    },
+    {
+     "trial": 34,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 67
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 65
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 73
+    },
+    {
+     "trial": 40,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 74
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 77
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 71
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 81
+    },
+    {
+     "trial": 45,
+     "success": true,
+     "steps": 75
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 80
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 125
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 65
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 64
+    }
+   ]
+  },
+  "1": {
+   "language": "pick up the black bowl next to the ramekin and place it on the plate",
+   "successes": 45,
+   "trials": 50,
+   "success_rate": 0.9,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 117
+    },
+    {
+     "trial": 1,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 110
+    },
+    {
+     "trial": 4,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 5,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 157
+    },
+    {
+     "trial": 7,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 133
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 123
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 134
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 115
+    },
+    {
+     "trial": 13,
+     "success": true,
+     "steps": 119
+    },
+    {
+     "trial": 14,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 104
+    },
+    {
+     "trial": 16,
+     "success": true,
+     "steps": 120
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 18,
+     "success": true,
+     "steps": 115
+    },
+    {
+     "trial": 19,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 114
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 118
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 114
+    },
+    {
+     "trial": 24,
+     "success": true,
+     "steps": 119
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 26,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 27,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 158
+    },
+    {
+     "trial": 29,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 115
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 110
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 124
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 134
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 118
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 120
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 149
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 104
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 114
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 126
+    },
+    {
+     "trial": 45,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 128
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 117
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 137
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 105
+    }
+   ]
+  },
+  "2": {
+   "language": "pick up the black bowl from table center and place it on the plate",
+   "successes": 45,
+   "trials": 50,
+   "success_rate": 0.9,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 1,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 102
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 4,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 5,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 114
+    },
+    {
+     "trial": 8,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 114
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 103
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 13,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 14,
+     "success": true,
+     "steps": 90
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 100
+    },
+    {
+     "trial": 16,
+     "success": true,
+     "steps": 97
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 105
+    },
+    {
+     "trial": 18,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 19,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 24,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 90
+    },
+    {
+     "trial": 26,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 27,
+     "success": true,
+     "steps": 84
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 29,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 98
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 98
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 114
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 100
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 36,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 98
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 97
+    },
+    {
+     "trial": 45,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 46,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 114
+    }
+   ]
+  },
+  "3": {
+   "language": "pick up the black bowl on the cookie box and place it on the plate",
+   "successes": 47,
+   "trials": 50,
+   "success_rate": 0.94,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 1,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 2,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 81
+    },
+    {
+     "trial": 4,
+     "success": true,
+     "steps": 85
+    },
+    {
+     "trial": 5,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 84
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 81
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 85
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 13,
+     "success": true,
+     "steps": 82
+    },
+    {
+     "trial": 14,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 16,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 17,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 18,
+     "success": true,
+     "steps": 87
+    },
+    {
+     "trial": 19,
+     "success": true,
+     "steps": 79
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 97
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 81
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 87
+    },
+    {
+     "trial": 24,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 83
+    },
+    {
+     "trial": 26,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 27,
+     "success": true,
+     "steps": 84
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 85
+    },
+    {
+     "trial": 29,
+     "success": true,
+     "steps": 90
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 81
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 82
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 85
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 85
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 85
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 86
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 82
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 84
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 80
+    },
+    {
+     "trial": 45,
+     "success": true,
+     "steps": 84
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 82
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 82
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 90
+    }
+   ]
+  },
+  "4": {
+   "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "successes": 24,
+   "trials": 50,
+   "success_rate": 0.48,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 132
+    },
+    {
+     "trial": 1,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 2,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 3,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 4,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 5,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 182
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 8,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 130
+    },
+    {
+     "trial": 10,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 11,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 143
+    },
+    {
+     "trial": 13,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 14,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 138
+    },
+    {
+     "trial": 16,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 140
+    },
+    {
+     "trial": 18,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 19,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 133
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 181
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 149
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 182
+    },
+    {
+     "trial": 24,
+     "success": true,
+     "steps": 124
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 126
+    },
+    {
+     "trial": 26,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 27,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 201
+    },
+    {
+     "trial": 29,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 30,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 145
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 128
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 157
+    },
+    {
+     "trial": 34,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 35,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 137
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 137
+    },
+    {
+     "trial": 38,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 138
+    },
+    {
+     "trial": 40,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 155
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 136
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 139
+    },
+    {
+     "trial": 44,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 45,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 46,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 47,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 124
+    },
+    {
+     "trial": 49,
+     "success": false,
+     "steps": 220
+    }
+   ]
+  },
+  "5": {
+   "language": "pick up the black bowl on the ramekin and place it on the plate",
+   "successes": 47,
+   "trials": 50,
+   "success_rate": 0.94,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 1,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 90
+    },
+    {
+     "trial": 4,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 5,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 123
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 120
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 130
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 118
+    },
+    {
+     "trial": 13,
+     "success": true,
+     "steps": 103
+    },
+    {
+     "trial": 14,
+     "success": true,
+     "steps": 118
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 16,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 18,
+     "success": true,
+     "steps": 98
+    },
+    {
+     "trial": 19,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 152
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 100
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 24,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 26,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 27,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 29,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 103
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 103
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 86
+    },
+    {
+     "trial": 37,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 104
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 124
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 108
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 45,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 110
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 93
+    }
+   ]
+  },
+  "6": {
+   "language": "pick up the black bowl next to the cookie box and place it on the plate",
+   "successes": 41,
+   "trials": 50,
+   "success_rate": 0.82,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 1,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 105
+    },
+    {
+     "trial": 4,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 5,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 11,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 13,
+     "success": true,
+     "steps": 102
+    },
+    {
+     "trial": 14,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 103
+    },
+    {
+     "trial": 16,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 18,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 19,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 108
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 98
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 97
+    },
+    {
+     "trial": 24,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 167
+    },
+    {
+     "trial": 26,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 27,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 29,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 32,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 115
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 104
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 42,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 112
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 45,
+     "success": true,
+     "steps": 102
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 47,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 101
+    }
+   ]
+  },
+  "7": {
+   "language": "pick up the black bowl on the stove and place it on the plate",
+   "successes": 33,
+   "trials": 50,
+   "success_rate": 0.66,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 1,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 3,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 4,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 5,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 126
+    },
+    {
+     "trial": 7,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 137
+    },
+    {
+     "trial": 9,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 10,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 117
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 130
+    },
+    {
+     "trial": 13,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 14,
+     "success": true,
+     "steps": 138
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 118
+    },
+    {
+     "trial": 16,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 126
+    },
+    {
+     "trial": 18,
+     "success": true,
+     "steps": 132
+    },
+    {
+     "trial": 19,
+     "success": true,
+     "steps": 152
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 132
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 152
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 135
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 120
+    },
+    {
+     "trial": 24,
+     "success": true,
+     "steps": 114
+    },
+    {
+     "trial": 25,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 26,
+     "success": true,
+     "steps": 132
+    },
+    {
+     "trial": 27,
+     "success": true,
+     "steps": 132
+    },
+    {
+     "trial": 28,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 29,
+     "success": true,
+     "steps": 199
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 31,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 32,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 33,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 125
+    },
+    {
+     "trial": 36,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 165
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 111
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 136
+    },
+    {
+     "trial": 41,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 126
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 124
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 45,
+     "success": true,
+     "steps": 115
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 125
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 135
+    }
+   ]
+  },
+  "8": {
+   "language": "pick up the black bowl next to the plate and place it on the plate",
+   "successes": 48,
+   "trials": 50,
+   "success_rate": 0.96,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 120
+    },
+    {
+     "trial": 1,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 4,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 5,
+     "success": true,
+     "steps": 118
+    },
+    {
+     "trial": 6,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 7,
+     "success": true,
+     "steps": 83
+    },
+    {
+     "trial": 8,
+     "success": true,
+     "steps": 107
+    },
+    {
+     "trial": 9,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 102
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 113
+    },
+    {
+     "trial": 12,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 13,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 14,
+     "success": true,
+     "steps": 98
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 16,
+     "success": true,
+     "steps": 115
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 18,
+     "success": true,
+     "steps": 100
+    },
+    {
+     "trial": 19,
+     "success": true,
+     "steps": 104
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 24,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 25,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 26,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 27,
+     "success": true,
+     "steps": 102
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 98
+    },
+    {
+     "trial": 29,
+     "success": true,
+     "steps": 89
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 96
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 105
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 99
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 109
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 91
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 92
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 101
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 39,
+     "success": true,
+     "steps": 93
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 90
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 95
+    },
+    {
+     "trial": 44,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 45,
+     "success": true,
+     "steps": 155
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 94
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 88
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 97
+    },
+    {
+     "trial": 49,
+     "success": true,
+     "steps": 102
+    }
+   ]
+  },
+  "9": {
+   "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+   "successes": 29,
+   "trials": 50,
+   "success_rate": 0.58,
+   "episodes": [
+    {
+     "trial": 0,
+     "success": true,
+     "steps": 128
+    },
+    {
+     "trial": 1,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 2,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 3,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 4,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 5,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 6,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 7,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 8,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 9,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 10,
+     "success": true,
+     "steps": 126
+    },
+    {
+     "trial": 11,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 12,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 13,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 14,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 15,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 16,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 17,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 18,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 19,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 20,
+     "success": true,
+     "steps": 126
+    },
+    {
+     "trial": 21,
+     "success": true,
+     "steps": 130
+    },
+    {
+     "trial": 22,
+     "success": true,
+     "steps": 125
+    },
+    {
+     "trial": 23,
+     "success": true,
+     "steps": 105
+    },
+    {
+     "trial": 24,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 25,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 26,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 27,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 28,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 29,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 137
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 122
+    },
+    {
+     "trial": 32,
+     "success": true,
+     "steps": 127
+    },
+    {
+     "trial": 33,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 121
+    },
+    {
+     "trial": 35,
+     "success": true,
+     "steps": 124
+    },
+    {
+     "trial": 36,
+     "success": true,
+     "steps": 149
+    },
+    {
+     "trial": 37,
+     "success": true,
+     "steps": 143
+    },
+    {
+     "trial": 38,
+     "success": true,
+     "steps": 120
+    },
+    {
+     "trial": 39,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 40,
+     "success": true,
+     "steps": 106
+    },
+    {
+     "trial": 41,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 42,
+     "success": true,
+     "steps": 128
+    },
+    {
+     "trial": 43,
+     "success": true,
+     "steps": 169
+    },
+    {
+     "trial": 44,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 45,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 132
+    },
+    {
+     "trial": 47,
+     "success": true,
+     "steps": 169
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 133
+    },
+    {
+     "trial": 49,
+     "success": false,
+     "steps": 220
+    }
+   ]
+  }
+ },
+ "overall_success_rate": 0.804,
+ "overall_successes": 402,
+ "overall_trials": 500,
+ "wall_time_s": 2950.92053771019,
+ "finished": "2026-10-26T02:10:17.636796",
+ "executed_action_stats": {
+  "min": [
+   -1.0084441900253296,
+   -0.921505868434906,
+   -1.031659722328186,
+   -0.1747216433286667,
+   -0.3415531814098358,
+   -0.28274857997894287,
+   -1.0
+  ],
+  "max": [
+   0.9896605610847473,
+   0.946764349937439,
+   1.0435787439346313,
+   0.1562834084033966,
+   0.2709379494190216,
+   0.2679253816604614,
+   1.0
+  ],
+  "mean": [
+   0.1447711789522868,
+   0.12447946907964015,
+   -0.1583034365169951,
+   -0.005225489290776392,
+   -0.014351296469205221,
+   -0.01588087038710524,
+   0.08563647055182445
+  ],
+  "std": [
+   0.3976353011415305,
+   0.32533666645542786,
+   0.48718328239707737,
+   0.030669428217908256,
+   0.060924307575908575,
+   0.04934739275540226,
+   0.9963264499706737
+  ],
+  "gripper_close_fraction": 0.5428182352759122
+ },
+ "raw_policy_gripper_stats": {
+  "min": -0.204747274518013,
+  "max": 1.2584832906723022,
+  "mean": 0.4555091033385036
+ }
+}

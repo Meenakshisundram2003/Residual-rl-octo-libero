@@ -1,0 +1,270 @@
+job 2204679 on sg029 at Sun Nov 22 02:15:57 MST 2026 -> runs/res_task07_a0.1_s0_rand
+[run] node sg029  CUDA_VISIBLE_DEVICES=0
+[run] EGL: default device works
+[server] loaded /scratch/aviswa30/octo_runs/libero_spatial_octo_small step=50000 window_size=1 action_horizon=4 pad_to=16
+[server] READY on localhost:35846
+task 7: training on 35 init states
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+training on freshly randomised scenes (no fixed init states); all 50 benchmark states stay unseen
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+resumed from update 651, env step 1333248
+upd 652 steps 1335296 succ 1.000 (16 eps) |res| 0.0569 kl 0.0119 24s
+upd 653 steps 1337344 succ 1.000 (16 eps) |res| 0.0574 kl 0.0115 29s
+upd 654 steps 1339392 succ 1.000 (15 eps) |res| 0.0563 kl 0.0111 32s
+upd 655 steps 1341440 succ 0.944 (18 eps) |res| 0.0575 kl 0.0129 35s
+upd 656 steps 1343488 succ 1.000 (29 eps) |res| 0.0563 kl 0.0102 41s
+upd 657 steps 1345536 succ 0.929 (14 eps) |res| 0.0559 kl 0.0118 32s
+upd 658 steps 1347584 succ 0.867 (15 eps) |res| 0.0552 kl 0.0131 33s
+upd 659 steps 1349632 succ 0.944 (18 eps) |res| 0.0568 kl 0.0146 37s
+upd 660 steps 1351680 succ 1.000 (22 eps) |res| 0.0549 kl 0.0108 42s
+upd 661 steps 1353728 succ 0.800 (20 eps) |res| 0.0546 kl 0.0135 41s
+upd 662 steps 1355776 succ 1.000 (16 eps) |res| 0.0568 kl 0.0085 37s
+upd 663 steps 1357824 succ 1.000 (15 eps) |res| 0.0567 kl 0.0165 36s
+upd 664 steps 1359872 succ 1.000 (20 eps) |res| 0.0559 kl 0.0106 40s
+upd 665 steps 1361920 succ 0.952 (21 eps) |res| 0.0564 kl 0.0107 41s
+upd 666 steps 1363968 succ 1.000 (18 eps) |res| 0.0561 kl 0.0113 37s
+upd 667 steps 1366016 succ 1.000 (17 eps) |res| 0.0570 kl 0.0126 36s
+upd 668 steps 1368064 succ 1.000 (18 eps) |res| 0.0555 kl 0.0134 41s
+upd 669 steps 1370112 succ 0.905 (21 eps) |res| 0.0553 kl 0.0105 44s
+upd 670 steps 1372160 succ 0.875 (16 eps) |res| 0.0558 kl 0.0139 36s
+upd 671 steps 1374208 succ 0.944 (18 eps) |res| 0.0564 kl 0.0118 35s
+upd 672 steps 1376256 succ 0.933 (15 eps) |res| 0.0563 kl 0.0104 36s
+upd 673 steps 1378304 succ 0.955 (22 eps) |res| 0.0552 kl 0.0119 43s
+upd 674 steps 1380352 succ 0.900 (20 eps) |res| 0.0565 kl 0.0134 41s
+upd 675 steps 1382400 succ 1.000 (17 eps) |res| 0.0570 kl 0.0124 36s
+upd 676 steps 1384448 succ 1.000 (17 eps) |res| 0.0565 kl 0.0121 36s
+upd 677 steps 1386496 succ 1.000 (19 eps) |res| 0.0573 kl 0.0111 36s
+upd 678 steps 1388544 succ 0.958 (24 eps) |res| 0.0561 kl 0.0102 45s
+upd 679 steps 1390592 succ 1.000 (17 eps) |res| 0.0569 kl 0.0132 38s
+upd 680 steps 1392640 succ 1.000 (14 eps) |res| 0.0547 kl 0.0104 34s
+upd 681 steps 1394688 succ 0.812 (16 eps) |res| 0.0551 kl 0.0129 33s
+upd 682 steps 1396736 succ 0.950 (20 eps) |res| 0.0567 kl 0.0103 40s
+upd 683 steps 1398784 succ 1.000 (19 eps) |res| 0.0568 kl 0.0111 38s
+upd 684 steps 1400832 succ 0.947 (19 eps) |res| 0.0564 kl 0.0117 37s
+upd 685 steps 1402880 succ 0.938 (16 eps) |res| 0.0556 kl 0.0109 35s
+upd 686 steps 1404928 succ 1.000 (19 eps) |res| 0.0569 kl 0.0132 38s
+upd 687 steps 1406976 succ 1.000 (21 eps) |res| 0.0570 kl 0.0110 44s
+upd 688 steps 1409024 succ 1.000 (17 eps) |res| 0.0579 kl 0.0150 37s
+upd 689 steps 1411072 succ 1.000 (14 eps) |res| 0.0558 kl 0.0165 32s
+upd 690 steps 1413120 succ 0.900 (20 eps) |res| 0.0572 kl 0.0121 47s
+upd 691 steps 1415168 succ 1.000 (21 eps) |res| 0.0580 kl 0.0149 40s
+upd 692 steps 1417216 succ 0.941 (17 eps) |res| 0.0574 kl 0.0110 38s
+upd 693 steps 1419264 succ 0.947 (19 eps) |res| 0.0567 kl 0.0123 39s
+upd 694 steps 1421312 succ 0.938 (16 eps) |res| 0.0561 kl 0.0189 37s
+upd 695 steps 1423360 succ 0.950 (20 eps) |res| 0.0570 kl 0.0136 41s
+upd 696 steps 1425408 succ 0.950 (20 eps) |res| 0.0566 kl 0.0119 41s
+upd 697 steps 1427456 succ 1.000 (19 eps) |res| 0.0569 kl 0.0137 39s
+upd 698 steps 1429504 succ 0.944 (18 eps) |res| 0.0570 kl 0.0123 41s
+upd 699 steps 1431552 succ 0.941 (17 eps) |res| 0.0567 kl 0.0138 37s
+upd 700 steps 1433600 succ 1.000 (19 eps) |res| 0.0569 kl 0.0143 40s
+upd 701 steps 1435648 succ 1.000 (19 eps) |res| 0.0567 kl 0.0106 40s
+upd 702 steps 1437696 succ 0.947 (19 eps) |res| 0.0559 kl 0.0116 39s
+upd 703 steps 1439744 succ 0.952 (21 eps) |res| 0.0563 kl 0.0125 43s
+upd 704 steps 1441792 succ 1.000 (17 eps) |res| 0.0573 kl 0.0114 39s
+upd 705 steps 1443840 succ 1.000 (22 eps) |res| 0.0569 kl 0.0101 43s
+upd 706 steps 1445888 succ 1.000 (18 eps) |res| 0.0564 kl 0.0110 40s
+upd 707 steps 1447936 succ 0.923 (13 eps) |res| 0.0560 kl 0.0113 31s
+upd 708 steps 1449984 succ 0.737 (19 eps) |res| 0.0547 kl 0.0116 39s
+upd 709 steps 1452032 succ 1.000 (21 eps) |res| 0.0571 kl 0.0092 42s
+upd 710 steps 1454080 succ 1.000 (17 eps) |res| 0.0564 kl 0.0106 36s
+upd 711 steps 1456128 succ 1.000 (18 eps) |res| 0.0568 kl 0.0142 37s
+upd 712 steps 1458176 succ 1.000 (20 eps) |res| 0.0565 kl 0.0104 41s
+upd 713 steps 1460224 succ 1.000 (22 eps) |res| 0.0566 kl 0.0176 40s
+upd 714 steps 1462272 succ 0.929 (14 eps) |res| 0.0555 kl 0.0139 34s
+upd 715 steps 1464320 succ 0.857 (14 eps) |res| 0.0543 kl 0.0144 37s
+upd 716 steps 1466368 succ 0.765 (17 eps) |res| 0.0549 kl 0.0118 38s
+upd 717 steps 1468416 succ 0.952 (21 eps) |res| 0.0574 kl 0.0103 42s
+upd 718 steps 1470464 succ 1.000 (20 eps) |res| 0.0579 kl 0.0138 43s
+upd 719 steps 1472512 succ 1.000 (20 eps) |res| 0.0574 kl 0.0110 43s
+upd 720 steps 1474560 succ 0.944 (18 eps) |res| 0.0576 kl 0.0103 37s
+upd 721 steps 1476608 succ 1.000 (15 eps) |res| 0.0556 kl 0.0153 36s
+upd 722 steps 1478656 succ 0.857 (21 eps) |res| 0.0566 kl 0.0203 43s
+upd 723 steps 1480704 succ 1.000 (19 eps) |res| 0.0564 kl 0.0176 39s
+upd 724 steps 1482752 succ 0.944 (18 eps) |res| 0.0564 kl 0.0134 40s
+upd 725 steps 1484800 succ 0.889 (18 eps) |res| 0.0574 kl 0.0121 39s
+upd 726 steps 1486848 succ 0.947 (19 eps) |res| 0.0561 kl 0.0104 38s
+upd 727 steps 1488896 succ 0.950 (20 eps) |res| 0.0579 kl 0.0120 42s
+upd 728 steps 1490944 succ 1.000 (20 eps) |res| 0.0570 kl 0.0114 37s
+upd 729 steps 1492992 succ 1.000 (15 eps) |res| 0.0559 kl 0.0121 35s
+upd 730 steps 1495040 succ 0.810 (21 eps) |res| 0.0563 kl 0.0167 41s
+upd 731 steps 1497088 succ 1.000 (17 eps) |res| 0.0568 kl 0.0136 37s
+upd 732 steps 1499136 succ 0.882 (17 eps) |res| 0.0566 kl 0.0143 37s
+upd 733 steps 1501184 succ 0.950 (20 eps) |res| 0.0572 kl 0.0114 40s
+upd 734 steps 1503232 succ 1.000 (17 eps) |res| 0.0570 kl 0.0105 35s
+upd 735 steps 1505280 succ 0.882 (17 eps) |res| 0.0561 kl 0.0127 38s
+upd 736 steps 1507328 succ 0.947 (19 eps) |res| 0.0578 kl 0.0118 40s
+upd 737 steps 1509376 succ 1.000 (24 eps) |res| 0.0579 kl 0.0122 44s
+upd 738 steps 1511424 succ 1.000 (17 eps) |res| 0.0584 kl 0.0160 37s
+upd 739 steps 1513472 succ 0.944 (18 eps) |res| 0.0566 kl 0.0130 40s
+upd 740 steps 1515520 succ 0.889 (18 eps) |res| 0.0571 kl 0.0137 39s
+upd 741 steps 1517568 succ 1.000 (23 eps) |res| 0.0582 kl 0.0124 42s
+upd 742 steps 1519616 succ 1.000 (17 eps) |res| 0.0581 kl 0.0186 36s
+upd 743 steps 1521664 succ 0.950 (20 eps) |res| 0.0577 kl 0.0134 42s
+upd 744 steps 1523712 succ 1.000 (21 eps) |res| 0.0582 kl 0.0141 42s
+upd 745 steps 1525760 succ 1.000 (20 eps) |res| 0.0587 kl 0.0112 38s
+upd 746 steps 1527808 succ 0.882 (17 eps) |res| 0.0576 kl 0.0194 38s
+upd 747 steps 1529856 succ 1.000 (17 eps) |res| 0.0572 kl 0.0151 36s
+upd 748 steps 1531904 succ 0.913 (23 eps) |res| 0.0583 kl 0.0141 42s
+upd 749 steps 1533952 succ 1.000 (21 eps) |res| 0.0594 kl 0.0112 40s
+upd 750 steps 1536000 succ 1.000 (15 eps) |res| 0.0581 kl 0.0168 34s
+upd 751 steps 1538048 succ 0.875 (16 eps) |res| 0.0578 kl 0.0127 34s
+upd 752 steps 1540096 succ 0.895 (19 eps) |res| 0.0563 kl 0.0131 40s
+upd 753 steps 1542144 succ 0.909 (22 eps) |res| 0.0579 kl 0.0132 39s
+upd 754 steps 1544192 succ 1.000 (12 eps) |res| 0.0574 kl 0.0129 32s
+upd 755 steps 1546240 succ 0.818 (22 eps) |res| 0.0574 kl 0.0122 43s
+upd 756 steps 1548288 succ 1.000 (17 eps) |res| 0.0588 kl 0.0148 36s
+upd 757 steps 1550336 succ 0.947 (19 eps) |res| 0.0583 kl 0.0124 40s
+upd 758 steps 1552384 succ 1.000 (23 eps) |res| 0.0593 kl 0.0123 41s
+upd 759 steps 1554432 succ 1.000 (19 eps) |res| 0.0588 kl 0.0125 39s
+upd 760 steps 1556480 succ 0.941 (17 eps) |res| 0.0587 kl 0.0130 36s
+upd 761 steps 1558528 succ 1.000 (23 eps) |res| 0.0587 kl 0.0161 43s
+upd 762 steps 1560576 succ 1.000 (16 eps) |res| 0.0575 kl 0.0104 34s
+upd 763 steps 1562624 succ 0.800 (15 eps) |res| 0.0574 kl 0.0160 35s
+upd 764 steps 1564672 succ 0.913 (23 eps) |res| 0.0584 kl 0.0124 44s
+upd 765 steps 1566720 succ 0.947 (19 eps) |res| 0.0591 kl 0.0106 36s
+upd 766 steps 1568768 succ 0.941 (17 eps) |res| 0.0574 kl 0.0121 36s
+upd 767 steps 1570816 succ 0.867 (15 eps) |res| 0.0581 kl 0.0197 35s
+upd 768 steps 1572864 succ 0.900 (20 eps) |res| 0.0586 kl 0.0118 41s
+upd 769 steps 1574912 succ 1.000 (21 eps) |res| 0.0595 kl 0.0136 42s
+upd 770 steps 1576960 succ 0.944 (18 eps) |res| 0.0597 kl 0.0137 39s
+upd 771 steps 1579008 succ 1.000 (16 eps) |res| 0.0597 kl 0.0113 36s
+upd 772 steps 1581056 succ 0.913 (23 eps) |res| 0.0585 kl 0.0132 43s
+upd 773 steps 1583104 succ 1.000 (19 eps) |res| 0.0590 kl 0.0131 40s
+upd 774 steps 1585152 succ 0.833 (18 eps) |res| 0.0575 kl 0.0126 39s
+upd 775 steps 1587200 succ 1.000 (17 eps) |res| 0.0595 kl 0.0110 38s
+upd 776 steps 1589248 succ 0.900 (20 eps) |res| 0.0582 kl 0.0129 38s
+upd 777 steps 1591296 succ 0.952 (21 eps) |res| 0.0590 kl 0.0135 42s
+upd 778 steps 1593344 succ 0.889 (18 eps) |res| 0.0590 kl 0.0112 37s
+upd 779 steps 1595392 succ 1.000 (19 eps) |res| 0.0603 kl 0.0112 41s
+upd 780 steps 1597440 succ 1.000 (20 eps) |res| 0.0611 kl 0.0140 39s
+upd 781 steps 1599488 succ 0.905 (21 eps) |res| 0.0585 kl 0.0141 41s
+upd 782 steps 1601536 succ 1.000 (20 eps) |res| 0.0606 kl 0.0154 40s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+finished at Sun Nov 22 03:42:56 MST 2026

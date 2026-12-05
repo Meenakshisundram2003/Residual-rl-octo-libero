@@ -1,0 +1,74 @@
+{
+ "task_id": 9,
+ "scenes": "heldout",
+ "seeds": {
+  "0": {
+   "successes": 10,
+   "trials": 15,
+   "success_rate": 0.6666666666666666
+  },
+  "1": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  },
+  "2": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  },
+  "3": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  },
+  "4": {
+   "successes": 13,
+   "trials": 15,
+   "success_rate": 0.8666666666666667
+  },
+  "5": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  },
+  "6": {
+   "successes": 13,
+   "trials": 15,
+   "success_rate": 0.8666666666666667
+  },
+  "7": {
+   "successes": 13,
+   "trials": 15,
+   "success_rate": 0.8666666666666667
+  },
+  "8": {
+   "successes": 13,
+   "trials": 15,
+   "success_rate": 0.8666666666666667
+  },
+  "9": {
+   "successes": 12,
+   "trials": 15,
+   "success_rate": 0.8
+  }
+ },
+ "mode": "residual",
+ "ckpt": "/scratch/mganapa3/octo_libero/residual/runs/task9_seed0/ckpt/latest.pt",
+ "global_step": 300000,
+ "deterministic_residual": true,
+ "action_scale": 0.1,
+ "split": "/scratch/mganapa3/octo_libero/residual/split.json",
+ "split_generated": false,
+ "residual_dims": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0
+ ],
+ "mean_success_rate": 0.8133333333333335,
+ "std_over_seeds": 0.06126243889817878
+}

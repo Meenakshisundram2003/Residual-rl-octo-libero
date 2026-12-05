@@ -1,0 +1,541 @@
+job 2204675 on sg029 at Sat Nov 21 22:29:45 MST 2026 -> runs/res_task04_a0.1_s0_rand
+[run] node sg029  CUDA_VISIBLE_DEVICES=0
+[run] EGL: default device works
+[server] loaded /scratch/aviswa30/octo_runs/libero_spatial_octo_small step=50000 window_size=1 action_horizon=4 pad_to=16
+[server] READY on localhost:28967
+task 4: training on 35 init states
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+training on freshly randomised scenes (no fixed init states); all 50 benchmark states stay unseen
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+resumed from update 380, env step 778240
+upd 381 steps 780288 succ 1.000 (7 eps) |res| 0.0428 kl 0.0119 16s
+upd 382 steps 782336 succ 0.545 (11 eps) |res| 0.0435 kl 0.0117 27s
+upd 383 steps 784384 succ 0.857 (14 eps) |res| 0.0433 kl 0.0098 34s
+upd 384 steps 786432 succ 0.933 (15 eps) |res| 0.0427 kl 0.0108 36s
+upd 385 steps 788480 succ 0.688 (16 eps) |res| 0.0435 kl 0.0102 35s
+upd 386 steps 790528 succ 1.000 (14 eps) |res| 0.0428 kl 0.0120 37s
+upd 387 steps 792576 succ 0.833 (12 eps) |res| 0.0430 kl 0.0114 35s
+upd 388 steps 794624 succ 0.786 (14 eps) |res| 0.0431 kl 0.0103 35s
+upd 389 steps 796672 succ 0.833 (12 eps) |res| 0.0432 kl 0.0101 33s
+upd 390 steps 798720 succ 0.643 (14 eps) |res| 0.0433 kl 0.0101 37s
+upd 391 steps 800768 succ 0.667 (15 eps) |res| 0.0429 kl 0.0110 37s
+upd 392 steps 802816 succ 0.818 (11 eps) |res| 0.0430 kl 0.0108 30s
+upd 393 steps 804864 succ 0.545 (11 eps) |res| 0.0432 kl 0.0109 31s
+upd 394 steps 806912 succ 0.929 (14 eps) |res| 0.0435 kl 0.0124 37s
+upd 395 steps 808960 succ 0.600 (15 eps) |res| 0.0434 kl 0.0139 38s
+upd 396 steps 811008 succ 0.769 (13 eps) |res| 0.0437 kl 0.0149 33s
+upd 397 steps 813056 succ 0.923 (13 eps) |res| 0.0434 kl 0.0102 35s
+upd 398 steps 815104 succ 0.867 (15 eps) |res| 0.0438 kl 0.0125 36s
+upd 399 steps 817152 succ 0.714 (14 eps) |res| 0.0437 kl 0.0131 33s
+upd 400 steps 819200 succ 0.714 (14 eps) |res| 0.0439 kl 0.0139 35s
+upd 401 steps 821248 succ 0.786 (14 eps) |res| 0.0442 kl 0.0135 38s
+upd 402 steps 823296 succ 0.714 (14 eps) |res| 0.0439 kl 0.0119 33s
+upd 403 steps 825344 succ 0.818 (11 eps) |res| 0.0441 kl 0.0103 32s
+upd 404 steps 827392 succ 0.538 (13 eps) |res| 0.0444 kl 0.0157 33s
+upd 405 steps 829440 succ 0.692 (13 eps) |res| 0.0437 kl 0.0121 33s
+upd 406 steps 831488 succ 0.750 (16 eps) |res| 0.0442 kl 0.0127 37s
+upd 407 steps 833536 succ 0.933 (15 eps) |res| 0.0445 kl 0.0135 36s
+upd 408 steps 835584 succ 0.667 (12 eps) |res| 0.0447 kl 0.0107 34s
+upd 409 steps 837632 succ 0.500 (12 eps) |res| 0.0442 kl 0.0117 34s
+upd 410 steps 839680 succ 0.556 (9 eps) |res| 0.0444 kl 0.0109 28s
+upd 411 steps 841728 succ 0.429 (14 eps) |res| 0.0451 kl 0.0109 37s
+upd 412 steps 843776 succ 0.636 (11 eps) |res| 0.0445 kl 0.0136 36s
+upd 413 steps 845824 succ 0.688 (16 eps) |res| 0.0448 kl 0.0108 41s
+upd 414 steps 847872 succ 0.833 (12 eps) |res| 0.0440 kl 0.0118 33s
+upd 415 steps 849920 succ 0.733 (15 eps) |res| 0.0445 kl 0.0094 34s
+upd 416 steps 851968 succ 0.545 (11 eps) |res| 0.0441 kl 0.0108 30s
+upd 417 steps 854016 succ 0.500 (12 eps) |res| 0.0445 kl 0.0113 31s
+upd 418 steps 856064 succ 0.824 (17 eps) |res| 0.0440 kl 0.0108 39s
+upd 419 steps 858112 succ 0.900 (10 eps) |res| 0.0439 kl 0.0109 31s
+upd 420 steps 860160 succ 0.538 (13 eps) |res| 0.0445 kl 0.0121 33s
+upd 421 steps 862208 succ 0.769 (13 eps) |res| 0.0443 kl 0.0098 32s
+upd 422 steps 864256 succ 0.714 (14 eps) |res| 0.0435 kl 0.0101 34s
+upd 423 steps 866304 succ 0.800 (10 eps) |res| 0.0439 kl 0.0160 29s
+upd 424 steps 868352 succ 0.462 (13 eps) |res| 0.0442 kl 0.0138 32s
+upd 425 steps 870400 succ 0.733 (15 eps) |res| 0.0438 kl 0.0122 38s
+upd 426 steps 872448 succ 0.929 (14 eps) |res| 0.0438 kl 0.0135 33s
+upd 427 steps 874496 succ 0.875 (16 eps) |res| 0.0438 kl 0.0114 40s
+upd 428 steps 876544 succ 0.857 (14 eps) |res| 0.0437 kl 0.0105 32s
+upd 429 steps 878592 succ 0.857 (14 eps) |res| 0.0430 kl 0.0126 33s
+upd 430 steps 880640 succ 0.800 (15 eps) |res| 0.0434 kl 0.0117 37s
+upd 431 steps 882688 succ 0.929 (14 eps) |res| 0.0430 kl 0.0115 35s
+upd 432 steps 884736 succ 0.688 (16 eps) |res| 0.0439 kl 0.0114 38s
+upd 433 steps 886784 succ 1.000 (14 eps) |res| 0.0438 kl 0.0124 35s
+upd 434 steps 888832 succ 0.692 (13 eps) |res| 0.0444 kl 0.0119 35s
+upd 435 steps 890880 succ 0.846 (13 eps) |res| 0.0441 kl 0.0102 34s
+upd 436 steps 892928 succ 0.800 (15 eps) |res| 0.0442 kl 0.0114 36s
+upd 437 steps 894976 succ 0.846 (13 eps) |res| 0.0445 kl 0.0109 34s
+upd 438 steps 897024 succ 0.875 (16 eps) |res| 0.0455 kl 0.0100 37s
+upd 439 steps 899072 succ 0.909 (11 eps) |res| 0.0444 kl 0.0167 29s
+upd 440 steps 901120 succ 0.647 (17 eps) |res| 0.0450 kl 0.0109 35s
+upd 441 steps 903168 succ 0.833 (12 eps) |res| 0.0453 kl 0.0106 30s
+upd 442 steps 905216 succ 0.600 (15 eps) |res| 0.0455 kl 0.0104 35s
+upd 443 steps 907264 succ 0.667 (12 eps) |res| 0.0451 kl 0.0126 32s
+upd 444 steps 909312 succ 0.667 (15 eps) |res| 0.0459 kl 0.0106 35s
+upd 445 steps 911360 succ 0.929 (14 eps) |res| 0.0459 kl 0.0116 34s
+upd 446 steps 913408 succ 0.857 (14 eps) |res| 0.0453 kl 0.0113 33s
+upd 447 steps 915456 succ 0.800 (15 eps) |res| 0.0452 kl 0.0128 35s
+upd 448 steps 917504 succ 0.846 (13 eps) |res| 0.0450 kl 0.0107 31s
+upd 449 steps 919552 succ 0.625 (16 eps) |res| 0.0443 kl 0.0107 34s
+upd 450 steps 921600 succ 1.000 (9 eps) |res| 0.0456 kl 0.0109 29s
+upd 451 steps 923648 succ 0.625 (16 eps) |res| 0.0452 kl 0.0126 37s
+upd 452 steps 925696 succ 0.867 (15 eps) |res| 0.0452 kl 0.0107 40s
+upd 453 steps 927744 succ 0.846 (13 eps) |res| 0.0448 kl 0.0134 34s
+upd 454 steps 929792 succ 0.786 (14 eps) |res| 0.0446 kl 0.0117 32s
+upd 455 steps 931840 succ 0.867 (15 eps) |res| 0.0454 kl 0.0158 36s
+upd 456 steps 933888 succ 0.846 (13 eps) |res| 0.0452 kl 0.0109 34s
+upd 457 steps 935936 succ 0.812 (16 eps) |res| 0.0449 kl 0.0100 38s
+upd 458 steps 937984 succ 0.786 (14 eps) |res| 0.0454 kl 0.0139 32s
+upd 459 steps 940032 succ 0.800 (15 eps) |res| 0.0452 kl 0.0137 34s
+upd 460 steps 942080 succ 0.929 (14 eps) |res| 0.0447 kl 0.0112 33s
+upd 461 steps 944128 succ 0.923 (13 eps) |res| 0.0457 kl 0.0106 32s
+upd 462 steps 946176 succ 0.692 (13 eps) |res| 0.0463 kl 0.0115 31s
+upd 463 steps 948224 succ 0.812 (16 eps) |res| 0.0457 kl 0.0114 34s
+upd 464 steps 950272 succ 0.900 (10 eps) |res| 0.0454 kl 0.0116 28s
+upd 465 steps 952320 succ 0.600 (15 eps) |res| 0.0456 kl 0.0115 33s
+upd 466 steps 954368 succ 0.857 (14 eps) |res| 0.0455 kl 0.0133 31s
+upd 467 steps 956416 succ 0.923 (13 eps) |res| 0.0450 kl 0.0108 34s
+upd 468 steps 958464 succ 0.769 (13 eps) |res| 0.0456 kl 0.0118 33s
+upd 469 steps 960512 succ 0.786 (14 eps) |res| 0.0454 kl 0.0122 31s
+upd 470 steps 962560 succ 0.875 (16 eps) |res| 0.0452 kl 0.0112 39s
+upd 471 steps 964608 succ 0.933 (15 eps) |res| 0.0448 kl 0.0102 34s
+upd 472 steps 966656 succ 0.882 (17 eps) |res| 0.0453 kl 0.0128 39s
+upd 473 steps 968704 succ 0.846 (13 eps) |res| 0.0448 kl 0.0102 30s
+upd 474 steps 970752 succ 0.750 (12 eps) |res| 0.0453 kl 0.0098 30s
+upd 475 steps 972800 succ 0.714 (14 eps) |res| 0.0456 kl 0.0126 30s
+upd 476 steps 974848 succ 0.846 (13 eps) |res| 0.0456 kl 0.0133 29s
+upd 477 steps 976896 succ 0.643 (14 eps) |res| 0.0465 kl 0.0124 32s
+upd 478 steps 978944 succ 0.786 (14 eps) |res| 0.0454 kl 0.0113 33s
+upd 479 steps 980992 succ 0.786 (14 eps) |res| 0.0458 kl 0.0112 33s
+upd 480 steps 983040 succ 0.929 (14 eps) |res| 0.0460 kl 0.0124 34s
+upd 481 steps 985088 succ 0.867 (15 eps) |res| 0.0462 kl 0.0115 34s
+upd 482 steps 987136 succ 0.833 (12 eps) |res| 0.0471 kl 0.0131 32s
+upd 483 steps 989184 succ 0.733 (15 eps) |res| 0.0454 kl 0.0118 35s
+upd 484 steps 991232 succ 0.867 (15 eps) |res| 0.0461 kl 0.0109 34s
+upd 485 steps 993280 succ 0.818 (11 eps) |res| 0.0454 kl 0.0148 30s
+upd 486 steps 995328 succ 0.583 (12 eps) |res| 0.0456 kl 0.0107 32s
+upd 487 steps 997376 succ 0.667 (15 eps) |res| 0.0458 kl 0.0106 35s
+upd 488 steps 999424 succ 0.929 (14 eps) |res| 0.0468 kl 0.0118 32s
+upd 489 steps 1001472 succ 0.714 (14 eps) |res| 0.0466 kl 0.0131 31s
+upd 490 steps 1003520 succ 0.812 (16 eps) |res| 0.0473 kl 0.0112 36s
+upd 491 steps 1005568 succ 0.923 (13 eps) |res| 0.0467 kl 0.0107 31s
+upd 492 steps 1007616 succ 0.667 (15 eps) |res| 0.0470 kl 0.0149 34s
+upd 493 steps 1009664 succ 0.786 (14 eps) |res| 0.0470 kl 0.0172 32s
+upd 494 steps 1011712 succ 0.923 (13 eps) |res| 0.0458 kl 0.0132 32s
+upd 495 steps 1013760 succ 0.857 (14 eps) |res| 0.0460 kl 0.0125 35s
+upd 496 steps 1015808 succ 0.857 (14 eps) |res| 0.0466 kl 0.0141 36s
+upd 497 steps 1017856 succ 0.786 (14 eps) |res| 0.0461 kl 0.0105 36s
+upd 498 steps 1019904 succ 0.867 (15 eps) |res| 0.0462 kl 0.0139 36s
+upd 499 steps 1021952 succ 0.875 (16 eps) |res| 0.0462 kl 0.0174 38s
+upd 500 steps 1024000 succ 1.000 (10 eps) |res| 0.0463 kl 0.0144 29s
+upd 501 steps 1026048 succ 0.688 (16 eps) |res| 0.0466 kl 0.0115 37s
+upd 502 steps 1028096 succ 0.812 (16 eps) |res| 0.0462 kl 0.0105 37s
+upd 503 steps 1030144 succ 0.857 (14 eps) |res| 0.0466 kl 0.0106 35s
+upd 504 steps 1032192 succ 0.846 (13 eps) |res| 0.0468 kl 0.0124 34s
+upd 505 steps 1034240 succ 0.923 (13 eps) |res| 0.0461 kl 0.0193 33s
+upd 506 steps 1036288 succ 0.800 (15 eps) |res| 0.0469 kl 0.0103 31s
+upd 507 steps 1038336 succ 0.846 (13 eps) |res| 0.0468 kl 0.0101 30s
+upd 508 steps 1040384 succ 0.867 (15 eps) |res| 0.0468 kl 0.0106 33s
+upd 509 steps 1042432 succ 0.727 (11 eps) |res| 0.0466 kl 0.0105 30s
+upd 510 steps 1044480 succ 0.417 (12 eps) |res| 0.0461 kl 0.0125 33s
+upd 511 steps 1046528 succ 0.571 (14 eps) |res| 0.0464 kl 0.0102 36s
+upd 512 steps 1048576 succ 0.923 (13 eps) |res| 0.0477 kl 0.0133 35s
+upd 513 steps 1050624 succ 0.769 (13 eps) |res| 0.0475 kl 0.0107 34s
+upd 514 steps 1052672 succ 0.857 (14 eps) |res| 0.0480 kl 0.0100 33s
+upd 515 steps 1054720 succ 0.692 (13 eps) |res| 0.0470 kl 0.0122 33s
+upd 516 steps 1056768 succ 0.857 (14 eps) |res| 0.0468 kl 0.0123 33s
+upd 517 steps 1058816 succ 0.643 (14 eps) |res| 0.0473 kl 0.0107 32s
+upd 518 steps 1060864 succ 0.846 (13 eps) |res| 0.0477 kl 0.0117 33s
+upd 519 steps 1062912 succ 0.846 (13 eps) |res| 0.0471 kl 0.0136 33s
+upd 520 steps 1064960 succ 0.583 (12 eps) |res| 0.0470 kl 0.0113 32s
+upd 521 steps 1067008 succ 0.727 (11 eps) |res| 0.0476 kl 0.0106 31s
+upd 522 steps 1069056 succ 0.462 (13 eps) |res| 0.0471 kl 0.0118 34s
+upd 523 steps 1071104 succ 0.923 (13 eps) |res| 0.0467 kl 0.0114 32s
+upd 524 steps 1073152 succ 0.667 (12 eps) |res| 0.0470 kl 0.0125 34s
+upd 525 steps 1075200 succ 0.800 (15 eps) |res| 0.0485 kl 0.0128 35s
+upd 526 steps 1077248 succ 1.000 (14 eps) |res| 0.0476 kl 0.0101 31s
+upd 527 steps 1079296 succ 0.667 (9 eps) |res| 0.0467 kl 0.0139 27s
+upd 528 steps 1081344 succ 0.625 (16 eps) |res| 0.0484 kl 0.0155 35s
+upd 529 steps 1083392 succ 0.857 (14 eps) |res| 0.0483 kl 0.0110 33s
+upd 530 steps 1085440 succ 0.846 (13 eps) |res| 0.0478 kl 0.0126 31s
+upd 531 steps 1087488 succ 0.857 (14 eps) |res| 0.0484 kl 0.0106 30s
+upd 532 steps 1089536 succ 0.545 (11 eps) |res| 0.0488 kl 0.0141 28s
+upd 533 steps 1091584 succ 0.615 (13 eps) |res| 0.0479 kl 0.0126 30s
+upd 534 steps 1093632 succ 0.875 (16 eps) |res| 0.0478 kl 0.0114 33s
+upd 535 steps 1095680 succ 0.818 (11 eps) |res| 0.0480 kl 0.0106 29s
+upd 536 steps 1097728 succ 0.778 (18 eps) |res| 0.0486 kl 0.0124 37s
+upd 537 steps 1099776 succ 0.900 (10 eps) |res| 0.0484 kl 0.0117 26s
+upd 538 steps 1101824 succ 0.667 (12 eps) |res| 0.0482 kl 0.0146 29s
+upd 539 steps 1103872 succ 0.500 (16 eps) |res| 0.0476 kl 0.0143 32s
+upd 540 steps 1105920 succ 1.000 (15 eps) |res| 0.0485 kl 0.0155 30s
+upd 541 steps 1107968 succ 0.900 (10 eps) |res| 0.0479 kl 0.0127 27s
+upd 542 steps 1110016 succ 0.643 (14 eps) |res| 0.0489 kl 0.0105 31s
+upd 543 steps 1112064 succ 0.857 (14 eps) |res| 0.0481 kl 0.0133 32s
+upd 544 steps 1114112 succ 0.615 (13 eps) |res| 0.0466 kl 0.0108 31s
+upd 545 steps 1116160 succ 0.692 (13 eps) |res| 0.0475 kl 0.0112 30s
+upd 546 steps 1118208 succ 0.889 (9 eps) |res| 0.0477 kl 0.0108 26s
+upd 547 steps 1120256 succ 0.467 (15 eps) |res| 0.0480 kl 0.0101 32s
+upd 548 steps 1122304 succ 0.941 (17 eps) |res| 0.0478 kl 0.0117 32s
+upd 549 steps 1124352 succ 0.857 (14 eps) |res| 0.0487 kl 0.0167 31s
+upd 550 steps 1126400 succ 0.917 (12 eps) |res| 0.0478 kl 0.0121 29s
+upd 551 steps 1128448 succ 0.786 (14 eps) |res| 0.0490 kl 0.0137 31s
+upd 552 steps 1130496 succ 0.800 (15 eps) |res| 0.0495 kl 0.0118 32s
+upd 553 steps 1132544 succ 0.923 (13 eps) |res| 0.0481 kl 0.0112 30s
+upd 554 steps 1134592 succ 0.636 (11 eps) |res| 0.0473 kl 0.0118 28s
+upd 555 steps 1136640 succ 0.600 (15 eps) |res| 0.0479 kl 0.0109 33s
+upd 556 steps 1138688 succ 0.846 (13 eps) |res| 0.0474 kl 0.0115 29s
+upd 557 steps 1140736 succ 0.692 (13 eps) |res| 0.0483 kl 0.0139 32s
+upd 558 steps 1142784 succ 0.545 (11 eps) |res| 0.0479 kl 0.0117 27s
+upd 559 steps 1144832 succ 0.667 (15 eps) |res| 0.0475 kl 0.0102 33s
+upd 560 steps 1146880 succ 0.800 (10 eps) |res| 0.0478 kl 0.0136 29s
+upd 561 steps 1148928 succ 0.643 (14 eps) |res| 0.0483 kl 0.0102 32s
+upd 562 steps 1150976 succ 0.800 (15 eps) |res| 0.0485 kl 0.0156 32s
+upd 563 steps 1153024 succ 0.818 (11 eps) |res| 0.0486 kl 0.0114 28s
+upd 564 steps 1155072 succ 0.692 (13 eps) |res| 0.0492 kl 0.0124 30s
+upd 565 steps 1157120 succ 0.615 (13 eps) |res| 0.0488 kl 0.0129 32s
+upd 566 steps 1159168 succ 0.714 (14 eps) |res| 0.0495 kl 0.0124 30s
+upd 567 steps 1161216 succ 0.667 (9 eps) |res| 0.0490 kl 0.0123 26s
+upd 568 steps 1163264 succ 0.538 (13 eps) |res| 0.0485 kl 0.0123 29s
+upd 569 steps 1165312 succ 0.700 (10 eps) |res| 0.0487 kl 0.0144 28s
+upd 570 steps 1167360 succ 0.667 (15 eps) |res| 0.0490 kl 0.0104 32s
+upd 571 steps 1169408 succ 0.571 (14 eps) |res| 0.0471 kl 0.0112 32s
+upd 572 steps 1171456 succ 0.727 (11 eps) |res| 0.0484 kl 0.0114 30s
+upd 573 steps 1173504 succ 0.769 (13 eps) |res| 0.0482 kl 0.0125 31s
+upd 574 steps 1175552 succ 0.615 (13 eps) |res| 0.0473 kl 0.0148 29s
+upd 575 steps 1177600 succ 0.643 (14 eps) |res| 0.0481 kl 0.0117 31s
+upd 576 steps 1179648 succ 0.818 (11 eps) |res| 0.0481 kl 0.0100 28s
+upd 577 steps 1181696 succ 0.667 (15 eps) |res| 0.0491 kl 0.0111 32s
+upd 578 steps 1183744 succ 0.818 (11 eps) |res| 0.0478 kl 0.0118 28s
+upd 579 steps 1185792 succ 0.600 (15 eps) |res| 0.0488 kl 0.0101 32s
+upd 580 steps 1187840 succ 0.727 (11 eps) |res| 0.0482 kl 0.0134 27s
+upd 581 steps 1189888 succ 0.706 (17 eps) |res| 0.0491 kl 0.0105 33s
+upd 582 steps 1191936 succ 0.900 (10 eps) |res| 0.0484 kl 0.0110 27s
+upd 583 steps 1193984 succ 0.429 (14 eps) |res| 0.0489 kl 0.0125 32s
+upd 584 steps 1196032 succ 0.636 (11 eps) |res| 0.0471 kl 0.0164 28s
+upd 585 steps 1198080 succ 0.800 (15 eps) |res| 0.0496 kl 0.0133 35s
+upd 586 steps 1200128 succ 0.909 (11 eps) |res| 0.0494 kl 0.0135 30s
+upd 587 steps 1202176 succ 0.583 (12 eps) |res| 0.0476 kl 0.0126 28s
+upd 588 steps 1204224 succ 0.462 (13 eps) |res| 0.0487 kl 0.0111 30s
+upd 589 steps 1206272 succ 0.733 (15 eps) |res| 0.0485 kl 0.0083 33s
+upd 590 steps 1208320 succ 0.750 (12 eps) |res| 0.0483 kl 0.0113 30s
+upd 591 steps 1210368 succ 0.625 (16 eps) |res| 0.0496 kl 0.0100 33s
+upd 592 steps 1212416 succ 0.917 (12 eps) |res| 0.0475 kl 0.0129 28s
+upd 593 steps 1214464 succ 0.800 (15 eps) |res| 0.0493 kl 0.0104 32s
+upd 594 steps 1216512 succ 0.846 (13 eps) |res| 0.0487 kl 0.0140 29s
+upd 595 steps 1218560 succ 0.812 (16 eps) |res| 0.0493 kl 0.0102 32s
+upd 596 steps 1220608 succ 0.923 (13 eps) |res| 0.0478 kl 0.0102 30s
+upd 597 steps 1222656 succ 0.667 (15 eps) |res| 0.0479 kl 0.0128 31s
+upd 598 steps 1224704 succ 0.818 (11 eps) |res| 0.0478 kl 0.0138 28s
+upd 599 steps 1226752 succ 0.615 (13 eps) |res| 0.0482 kl 0.0117 31s
+upd 600 steps 1228800 succ 0.667 (9 eps) |res| 0.0473 kl 0.0116 26s
+upd 601 steps 1230848 succ 0.467 (15 eps) |res| 0.0495 kl 0.0146 31s
+upd 602 steps 1232896 succ 0.800 (10 eps) |res| 0.0468 kl 0.0111 28s
+upd 603 steps 1234944 succ 0.500 (14 eps) |res| 0.0493 kl 0.0130 29s
+upd 604 steps 1236992 succ 0.714 (14 eps) |res| 0.0506 kl 0.0106 30s
+upd 605 steps 1239040 succ 0.875 (16 eps) |res| 0.0490 kl 0.0117 33s
+upd 606 steps 1241088 succ 0.786 (14 eps) |res| 0.0495 kl 0.0114 33s
+upd 607 steps 1243136 succ 0.667 (12 eps) |res| 0.0509 kl 0.0115 29s
+upd 608 steps 1245184 succ 0.769 (13 eps) |res| 0.0493 kl 0.0115 32s
+upd 609 steps 1247232 succ 0.750 (16 eps) |res| 0.0502 kl 0.0120 34s
+upd 610 steps 1249280 succ 0.917 (12 eps) |res| 0.0491 kl 0.0126 28s
+upd 611 steps 1251328 succ 0.688 (16 eps) |res| 0.0494 kl 0.0111 33s
+upd 612 steps 1253376 succ 1.000 (14 eps) |res| 0.0478 kl 0.0128 31s
+upd 613 steps 1255424 succ 0.667 (12 eps) |res| 0.0485 kl 0.0134 30s
+upd 614 steps 1257472 succ 0.667 (15 eps) |res| 0.0482 kl 0.0107 32s
+upd 615 steps 1259520 succ 0.800 (15 eps) |res| 0.0500 kl 0.0120 32s
+upd 616 steps 1261568 succ 0.923 (13 eps) |res| 0.0485 kl 0.0136 31s
+upd 617 steps 1263616 succ 0.786 (14 eps) |res| 0.0484 kl 0.0128 30s
+upd 618 steps 1265664 succ 0.929 (14 eps) |res| 0.0491 kl 0.0127 30s
+upd 619 steps 1267712 succ 0.846 (13 eps) |res| 0.0496 kl 0.0121 29s
+upd 620 steps 1269760 succ 0.786 (14 eps) |res| 0.0491 kl 0.0110 30s
+upd 621 steps 1271808 succ 0.714 (14 eps) |res| 0.0497 kl 0.0118 31s
+upd 622 steps 1273856 succ 0.750 (12 eps) |res| 0.0496 kl 0.0123 28s
+upd 623 steps 1275904 succ 0.786 (14 eps) |res| 0.0492 kl 0.0138 31s
+upd 624 steps 1277952 succ 0.867 (15 eps) |res| 0.0492 kl 0.0150 31s
+upd 625 steps 1280000 succ 0.714 (14 eps) |res| 0.0489 kl 0.0115 32s
+upd 626 steps 1282048 succ 0.786 (14 eps) |res| 0.0493 kl 0.0112 31s
+upd 627 steps 1284096 succ 0.786 (14 eps) |res| 0.0489 kl 0.0113 28s
+upd 628 steps 1286144 succ 0.857 (14 eps) |res| 0.0490 kl 0.0104 31s
+upd 629 steps 1288192 succ 0.846 (13 eps) |res| 0.0489 kl 0.0124 31s
+upd 630 steps 1290240 succ 0.875 (16 eps) |res| 0.0490 kl 0.0106 35s
+upd 631 steps 1292288 succ 0.929 (14 eps) |res| 0.0487 kl 0.0125 32s
+upd 632 steps 1294336 succ 0.812 (16 eps) |res| 0.0500 kl 0.0120 30s
+upd 633 steps 1296384 succ 0.867 (15 eps) |res| 0.0498 kl 0.0111 33s
+upd 634 steps 1298432 succ 0.875 (16 eps) |res| 0.0506 kl 0.0131 35s
+upd 635 steps 1300480 succ 0.846 (13 eps) |res| 0.0494 kl 0.0114 30s
+upd 636 steps 1302528 succ 0.846 (13 eps) |res| 0.0499 kl 0.0127 29s
+upd 637 steps 1304576 succ 0.846 (13 eps) |res| 0.0503 kl 0.0113 30s
+upd 638 steps 1306624 succ 0.667 (15 eps) |res| 0.0499 kl 0.0135 33s
+upd 639 steps 1308672 succ 0.714 (14 eps) |res| 0.0499 kl 0.0133 31s
+upd 640 steps 1310720 succ 0.933 (15 eps) |res| 0.0496 kl 0.0141 33s
+upd 641 steps 1312768 succ 0.812 (16 eps) |res| 0.0507 kl 0.0121 31s
+upd 642 steps 1314816 succ 0.786 (14 eps) |res| 0.0503 kl 0.0114 31s
+upd 643 steps 1316864 succ 0.727 (11 eps) |res| 0.0503 kl 0.0156 28s
+upd 644 steps 1318912 succ 0.733 (15 eps) |res| 0.0512 kl 0.0110 33s
+upd 645 steps 1320960 succ 0.929 (14 eps) |res| 0.0494 kl 0.0114 32s
+upd 646 steps 1323008 succ 0.733 (15 eps) |res| 0.0510 kl 0.0121 32s
+upd 647 steps 1325056 succ 0.800 (15 eps) |res| 0.0488 kl 0.0109 31s
+upd 648 steps 1327104 succ 0.800 (15 eps) |res| 0.0504 kl 0.0117 29s
+upd 649 steps 1329152 succ 0.750 (16 eps) |res| 0.0508 kl 0.0125 34s
+upd 650 steps 1331200 succ 1.000 (14 eps) |res| 0.0515 kl 0.0169 31s
+upd 651 steps 1333248 succ 0.857 (14 eps) |res| 0.0511 kl 0.0104 31s
+upd 652 steps 1335296 succ 0.857 (14 eps) |res| 0.0502 kl 0.0112 32s
+upd 653 steps 1337344 succ 0.769 (13 eps) |res| 0.0508 kl 0.0116 31s
+upd 654 steps 1339392 succ 0.769 (13 eps) |res| 0.0508 kl 0.0104 31s
+upd 655 steps 1341440 succ 0.571 (14 eps) |res| 0.0500 kl 0.0122 32s
+upd 656 steps 1343488 succ 0.917 (12 eps) |res| 0.0506 kl 0.0141 30s
+upd 657 steps 1345536 succ 0.667 (18 eps) |res| 0.0514 kl 0.0134 36s
+upd 658 steps 1347584 succ 1.000 (12 eps) |res| 0.0505 kl 0.0144 30s
+upd 659 steps 1349632 succ 0.714 (14 eps) |res| 0.0505 kl 0.0101 32s
+upd 660 steps 1351680 succ 0.750 (12 eps) |res| 0.0508 kl 0.0129 30s
+upd 661 steps 1353728 succ 0.867 (15 eps) |res| 0.0507 kl 0.0115 32s
+upd 662 steps 1355776 succ 0.800 (15 eps) |res| 0.0516 kl 0.0125 34s
+upd 663 steps 1357824 succ 1.000 (14 eps) |res| 0.0492 kl 0.0111 32s
+upd 664 steps 1359872 succ 0.765 (17 eps) |res| 0.0517 kl 0.0138 34s
+upd 665 steps 1361920 succ 0.750 (12 eps) |res| 0.0506 kl 0.0117 28s
+upd 666 steps 1363968 succ 0.615 (13 eps) |res| 0.0512 kl 0.0116 30s
+upd 667 steps 1366016 succ 0.615 (13 eps) |res| 0.0509 kl 0.0111 31s
+upd 668 steps 1368064 succ 0.857 (14 eps) |res| 0.0507 kl 0.0175 34s
+upd 669 steps 1370112 succ 0.923 (13 eps) |res| 0.0515 kl 0.0112 29s
+upd 670 steps 1372160 succ 0.714 (14 eps) |res| 0.0521 kl 0.0110 31s
+upd 671 steps 1374208 succ 0.833 (12 eps) |res| 0.0514 kl 0.0122 30s
+upd 672 steps 1376256 succ 0.571 (14 eps) |res| 0.0514 kl 0.0127 32s
+upd 673 steps 1378304 succ 0.727 (11 eps) |res| 0.0522 kl 0.0104 27s
+upd 674 steps 1380352 succ 0.688 (16 eps) |res| 0.0527 kl 0.0106 36s
+upd 675 steps 1382400 succ 0.800 (15 eps) |res| 0.0515 kl 0.0146 33s
+upd 676 steps 1384448 succ 0.750 (12 eps) |res| 0.0512 kl 0.0131 30s
+upd 677 steps 1386496 succ 0.562 (16 eps) |res| 0.0523 kl 0.0177 35s
+upd 678 steps 1388544 succ 0.929 (14 eps) |res| 0.0525 kl 0.0159 31s
+upd 679 steps 1390592 succ 0.700 (10 eps) |res| 0.0516 kl 0.0119 27s
+upd 680 steps 1392640 succ 0.538 (13 eps) |res| 0.0523 kl 0.0116 30s
+upd 681 steps 1394688 succ 0.667 (9 eps) |res| 0.0494 kl 0.0136 26s
+upd 682 steps 1396736 succ 0.500 (14 eps) |res| 0.0515 kl 0.0123 29s
+upd 683 steps 1398784 succ 0.692 (13 eps) |res| 0.0512 kl 0.0138 29s
+upd 684 steps 1400832 succ 0.667 (15 eps) |res| 0.0519 kl 0.0132 33s
+upd 685 steps 1402880 succ 0.667 (12 eps) |res| 0.0530 kl 0.0122 29s
+upd 686 steps 1404928 succ 0.556 (9 eps) |res| 0.0508 kl 0.0117 27s
+upd 687 steps 1406976 succ 0.429 (14 eps) |res| 0.0504 kl 0.0140 32s
+upd 688 steps 1409024 succ 0.571 (14 eps) |res| 0.0519 kl 0.0131 30s
+upd 689 steps 1411072 succ 0.786 (14 eps) |res| 0.0516 kl 0.0112 29s
+upd 690 steps 1413120 succ 0.846 (13 eps) |res| 0.0504 kl 0.0127 30s
+upd 691 steps 1415168 succ 0.688 (16 eps) |res| 0.0524 kl 0.0123 34s
+upd 692 steps 1417216 succ 0.900 (10 eps) |res| 0.0505 kl 0.0120 27s
+upd 693 steps 1419264 succ 0.615 (13 eps) |res| 0.0515 kl 0.0129 30s
+upd 694 steps 1421312 succ 0.556 (9 eps) |res| 0.0508 kl 0.0124 26s
+upd 695 steps 1423360 succ 0.273 (11 eps) |res| 0.0490 kl 0.0108 28s
+upd 696 steps 1425408 succ 0.533 (15 eps) |res| 0.0517 kl 0.0105 32s
+upd 697 steps 1427456 succ 0.818 (11 eps) |res| 0.0517 kl 0.0132 28s
+upd 698 steps 1429504 succ 0.643 (14 eps) |res| 0.0519 kl 0.0161 33s
+upd 699 steps 1431552 succ 0.500 (10 eps) |res| 0.0502 kl 0.0100 28s
+upd 700 steps 1433600 succ 0.533 (15 eps) |res| 0.0515 kl 0.0125 33s
+upd 701 steps 1435648 succ 0.636 (11 eps) |res| 0.0532 kl 0.0146 28s
+upd 702 steps 1437696 succ 0.455 (11 eps) |res| 0.0509 kl 0.0146 29s
+upd 703 steps 1439744 succ 0.500 (12 eps) |res| 0.0506 kl 0.0126 29s
+upd 704 steps 1441792 succ 0.727 (11 eps) |res| 0.0508 kl 0.0123 28s
+upd 705 steps 1443840 succ 0.538 (13 eps) |res| 0.0515 kl 0.0123 29s
+upd 706 steps 1445888 succ 0.714 (14 eps) |res| 0.0525 kl 0.0122 32s
+upd 707 steps 1447936 succ 0.583 (12 eps) |res| 0.0515 kl 0.0109 30s
+upd 708 steps 1449984 succ 0.545 (11 eps) |res| 0.0523 kl 0.0102 29s
+upd 709 steps 1452032 succ 0.667 (12 eps) |res| 0.0510 kl 0.0118 30s
+upd 710 steps 1454080 succ 0.455 (11 eps) |res| 0.0505 kl 0.0125 28s
+upd 711 steps 1456128 succ 0.538 (13 eps) |res| 0.0525 kl 0.0116 31s
+upd 712 steps 1458176 succ 0.818 (11 eps) |res| 0.0520 kl 0.0110 29s
+upd 713 steps 1460224 succ 0.688 (16 eps) |res| 0.0515 kl 0.0131 33s
+upd 714 steps 1462272 succ 0.583 (12 eps) |res| 0.0530 kl 0.0141 29s
+upd 715 steps 1464320 succ 0.583 (12 eps) |res| 0.0520 kl 0.0138 29s
+upd 716 steps 1466368 succ 0.545 (11 eps) |res| 0.0524 kl 0.0102 28s
+upd 717 steps 1468416 succ 0.571 (14 eps) |res| 0.0528 kl 0.0120 32s
+upd 718 steps 1470464 succ 0.727 (11 eps) |res| 0.0528 kl 0.0125 27s
+upd 719 steps 1472512 succ 0.500 (12 eps) |res| 0.0532 kl 0.0110 29s
+upd 720 steps 1474560 succ 0.643 (14 eps) |res| 0.0526 kl 0.0116 31s
+upd 721 steps 1476608 succ 0.800 (15 eps) |res| 0.0535 kl 0.0100 33s
+upd 722 steps 1478656 succ 0.667 (6 eps) |res| 0.0516 kl 0.0135 23s
+upd 723 steps 1480704 succ 0.333 (15 eps) |res| 0.0523 kl 0.0130 32s
+upd 724 steps 1482752 succ 0.933 (15 eps) |res| 0.0526 kl 0.0112 33s
+upd 725 steps 1484800 succ 0.667 (12 eps) |res| 0.0527 kl 0.0125 30s
+upd 726 steps 1486848 succ 0.857 (14 eps) |res| 0.0537 kl 0.0116 29s
+upd 727 steps 1488896 succ 0.923 (13 eps) |res| 0.0525 kl 0.0116 30s
+upd 728 steps 1490944 succ 0.800 (15 eps) |res| 0.0537 kl 0.0102 33s
+upd 729 steps 1492992 succ 0.846 (13 eps) |res| 0.0529 kl 0.0134 32s
+upd 730 steps 1495040 succ 0.733 (15 eps) |res| 0.0538 kl 0.0117 33s
+upd 731 steps 1497088 succ 0.867 (15 eps) |res| 0.0537 kl 0.0138 33s
+upd 732 steps 1499136 succ 0.769 (13 eps) |res| 0.0536 kl 0.0111 31s
+upd 733 steps 1501184 succ 0.833 (12 eps) |res| 0.0542 kl 0.0132 30s
+upd 734 steps 1503232 succ 0.692 (13 eps) |res| 0.0542 kl 0.0118 30s
+upd 735 steps 1505280 succ 0.727 (11 eps) |res| 0.0534 kl 0.0138 29s
+upd 736 steps 1507328 succ 0.692 (13 eps) |res| 0.0550 kl 0.0123 29s
+upd 737 steps 1509376 succ 0.615 (13 eps) |res| 0.0530 kl 0.0156 31s
+upd 738 steps 1511424 succ 0.714 (14 eps) |res| 0.0544 kl 0.0116 32s
+upd 739 steps 1513472 succ 0.714 (14 eps) |res| 0.0554 kl 0.0179 30s
+upd 740 steps 1515520 succ 0.917 (12 eps) |res| 0.0544 kl 0.0119 29s
+upd 741 steps 1517568 succ 0.750 (16 eps) |res| 0.0538 kl 0.0118 33s
+upd 742 steps 1519616 succ 0.909 (11 eps) |res| 0.0533 kl 0.0122 30s
+upd 743 steps 1521664 succ 0.538 (13 eps) |res| 0.0538 kl 0.0136 31s
+upd 744 steps 1523712 succ 0.923 (13 eps) |res| 0.0537 kl 0.0185 30s
+upd 745 steps 1525760 succ 0.625 (16 eps) |res| 0.0545 kl 0.0131 35s
+upd 746 steps 1527808 succ 0.800 (10 eps) |res| 0.0529 kl 0.0147 27s
+upd 747 steps 1529856 succ 0.643 (14 eps) |res| 0.0544 kl 0.0102 32s
+upd 748 steps 1531904 succ 0.750 (12 eps) |res| 0.0537 kl 0.0122 29s
+upd 749 steps 1533952 succ 0.800 (15 eps) |res| 0.0550 kl 0.0148 31s
+upd 750 steps 1536000 succ 0.929 (14 eps) |res| 0.0533 kl 0.0106 31s
+upd 751 steps 1538048 succ 0.818 (11 eps) |res| 0.0548 kl 0.0116 30s
+upd 752 steps 1540096 succ 0.643 (14 eps) |res| 0.0545 kl 0.0109 31s
+upd 753 steps 1542144 succ 0.867 (15 eps) |res| 0.0548 kl 0.0120 33s
+upd 754 steps 1544192 succ 1.000 (12 eps) |res| 0.0539 kl 0.0135 33s
+upd 755 steps 1546240 succ 0.615 (13 eps) |res| 0.0541 kl 0.0123 32s
+upd 756 steps 1548288 succ 0.533 (15 eps) |res| 0.0537 kl 0.0156 33s
+upd 757 steps 1550336 succ 0.923 (13 eps) |res| 0.0541 kl 0.0125 32s
+upd 758 steps 1552384 succ 0.750 (12 eps) |res| 0.0539 kl 0.0121 31s
+upd 759 steps 1554432 succ 0.636 (11 eps) |res| 0.0539 kl 0.0131 29s
+upd 760 steps 1556480 succ 0.750 (16 eps) |res| 0.0546 kl 0.0127 35s
+upd 761 steps 1558528 succ 0.727 (11 eps) |res| 0.0545 kl 0.0154 30s
+upd 762 steps 1560576 succ 0.692 (13 eps) |res| 0.0546 kl 0.0130 32s
+upd 763 steps 1562624 succ 0.846 (13 eps) |res| 0.0539 kl 0.0122 32s
+upd 764 steps 1564672 succ 0.923 (13 eps) |res| 0.0542 kl 0.0140 34s
+upd 765 steps 1566720 succ 0.846 (13 eps) |res| 0.0546 kl 0.0152 30s
+upd 766 steps 1568768 succ 0.812 (16 eps) |res| 0.0549 kl 0.0118 36s
+upd 767 steps 1570816 succ 0.933 (15 eps) |res| 0.0537 kl 0.0107 35s
+upd 768 steps 1572864 succ 0.727 (11 eps) |res| 0.0532 kl 0.0117 32s
+upd 769 steps 1574912 succ 0.667 (15 eps) |res| 0.0540 kl 0.0117 36s
+upd 770 steps 1576960 succ 0.833 (12 eps) |res| 0.0530 kl 0.0120 32s
+upd 771 steps 1579008 succ 0.643 (14 eps) |res| 0.0540 kl 0.0127 34s
+upd 772 steps 1581056 succ 0.857 (14 eps) |res| 0.0542 kl 0.0103 31s
+upd 773 steps 1583104 succ 0.778 (9 eps) |res| 0.0519 kl 0.0117 26s
+upd 774 steps 1585152 succ 0.462 (13 eps) |res| 0.0525 kl 0.0124 32s
+upd 775 steps 1587200 succ 0.615 (13 eps) |res| 0.0532 kl 0.0129 32s
+upd 776 steps 1589248 succ 0.786 (14 eps) |res| 0.0545 kl 0.0128 34s
+upd 777 steps 1591296 succ 0.917 (12 eps) |res| 0.0540 kl 0.0144 32s
+upd 778 steps 1593344 succ 0.571 (14 eps) |res| 0.0527 kl 0.0140 32s
+upd 779 steps 1595392 succ 0.857 (14 eps) |res| 0.0537 kl 0.0148 30s
+upd 780 steps 1597440 succ 0.750 (12 eps) |res| 0.0518 kl 0.0120 30s
+upd 781 steps 1599488 succ 0.714 (14 eps) |res| 0.0534 kl 0.0111 33s
+upd 782 steps 1601536 succ 0.615 (13 eps) |res| 0.0525 kl 0.0142 32s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+finished at Sun Nov 22 02:11:38 MST 2026

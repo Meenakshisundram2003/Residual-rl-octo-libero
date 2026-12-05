@@ -1,0 +1,327 @@
+# diff -u: reference repo (amazon-far/residual-offpolicy-rl @ 66262b06a0caf159fb001504949b7b48ccda5f64) vs octo_libero/residual/resfit_port
+# Generated 2026-11-22T00:24:38-07:00. Files with no hunks below are verbatim copies:
+#   verbatim: resfit/rl_finetuning/config/rlpd.py
+#   verbatim: resfit/rl_finetuning/config/residual_td3.py
+#   verbatim: resfit/rl_finetuning/off_policy/rl/__init__.py
+#   verbatim: resfit/rl_finetuning/off_policy/common_utils/__init__.py
+#   verbatim: resfit/rl_finetuning/off_policy/common_utils/utils.py
+#   verbatim: resfit/rl_finetuning/off_policy/common_utils/helper.py
+#   verbatim: resfit/rl_finetuning/off_policy/common_utils/data_aug.py
+#   verbatim: resfit/rl_finetuning/off_policy/networks/encoder.py
+#   verbatim: resfit/rl_finetuning/off_policy/networks/min_vit.py
+#   verbatim: resfit/rl_finetuning/utils/rb_transforms.py
+#   verbatim: resfit/rl_finetuning/utils/normalization.py
+--- a/resfit/rl_finetuning/off_policy/rl/q_agent.py
++++ b/resfit/rl_finetuning/off_policy/rl/q_agent.py
+@@ -2,6 +2,10 @@
+ 
+ # SPDX-License-Identifier: CC-BY-NC-4.0
+ 
++# Modified by octo_libero/residual (2026-11-21) from amazon-far/residual-offpolicy-rl @ 66262b06: added a low-dim mode
++# (rl_cameras=[]: no image encoders / encoder optimizer, empty feature) and an optional residual_action_mask applied to
++# every action produced by _act_default. All edits are marked "[OURS]". See residual/README.md and PORT_DIFF.patch.
++
+ from __future__ import annotations
+ 
+ import copy
+@@ -27,6 +31,7 @@
+         rl_cameras: list[str] | str,
+         cfg: QAgentConfig,
+         residual_actor: bool = False,
++        residual_action_mask: list[float] | None = None,  # [OURS] e.g. [1,1,1,1,1,1,0]: no residual on the gripper
+     ):
+         """Initialize the Q-agent.
+ 
+@@ -51,7 +56,8 @@
+         # Normalise *rl_cameras* to a list for unified processing
+         if isinstance(rl_cameras, str):
+             rl_cameras = [rl_cameras]
+-        assert len(rl_cameras) > 0, "At least one camera must be provided"
++        # [OURS] low-dim mode: no cameras -> no image encoder, actor/critic see only observation.state (+ base action)
++        self.lowdim = len(rl_cameras) == 0
+ 
+         self.rl_cameras = rl_cameras
+         self.cfg = cfg
+@@ -61,14 +67,17 @@
+         # that the helper function can iterate over them.
+         self.encoders: nn.ModuleList = self._build_encoders(obs_shape)
+ 
+-        # All encoders share the same architecture ⇒ repr / patch dim are identical.
+-        sample_encoder = self.encoders[0]
+-        repr_dim_single = int(sample_encoder.repr_dim)  # type: ignore[attr-defined]
+-        patch_repr_dim = int(sample_encoder.patch_repr_dim)  # type: ignore[attr-defined]
+-
+-        # Concatenate the patch dimension from every camera (dim=1) → overall
+-        # representation dimension scales linearly with #cameras.
+-        repr_dim = repr_dim_single * len(self.rl_cameras)
++        if self.lowdim:  # [OURS]
++            repr_dim, patch_repr_dim = 0, 0
++        else:
++            # All encoders share the same architecture ⇒ repr / patch dim are identical.
++            sample_encoder = self.encoders[0]
++            repr_dim_single = int(sample_encoder.repr_dim)  # type: ignore[attr-defined]
++            patch_repr_dim = int(sample_encoder.patch_repr_dim)  # type: ignore[attr-defined]
++
++            # Concatenate the patch dimension from every camera (dim=1) → overall
++            # representation dimension scales linearly with #cameras.
++            repr_dim = repr_dim_single * len(self.rl_cameras)
+         print("encoder output dim: ", repr_dim)
+         print("patch output dim: ", patch_repr_dim)
+ 
+@@ -107,8 +116,16 @@
+                 param.requires_grad = False
+             print("🧊 Encoder parameters frozen - no gradient updates will be performed")
+ 
++        # [OURS] residual action mask (registered buffer so it follows .to(device) and is saved in the state_dict)
++        if residual_action_mask is not None:
++            assert len(residual_action_mask) == action_dim
++            self.register_buffer("residual_action_mask", torch.tensor(residual_action_mask, dtype=torch.float32))
++        else:
++            self.residual_action_mask = None
++
+         # Create optimizers (PyTorch will ignore frozen parameters)
+-        self.encoder_opt = torch.optim.AdamW(self.encoders.parameters(), lr=self.cfg.critic_lr)
++        # [OURS] no encoder parameters in low-dim mode (AdamW rejects an empty parameter list)
++        self.encoder_opt = None if self.lowdim else torch.optim.AdamW(self.encoders.parameters(), lr=self.cfg.critic_lr)
+         self.critic_opt = torch.optim.AdamW(self.critic.parameters(), lr=self.cfg.critic_lr)
+         self.actor_opt = torch.optim.AdamW(self.actor.parameters(), lr=self.cfg.actor_lr)
+ 
+@@ -130,9 +147,10 @@
+             actor_start_factor = max(actor_start_factor, 1e-8)
+ 
+             # Create schedulers with appropriate start factors
+-            self.encoder_scheduler = torch.optim.lr_scheduler.LinearLR(
+-                self.encoder_opt, start_factor=critic_start_factor, total_iters=self.cfg.lr_warmup_steps
+-            )
++            if self.encoder_opt is not None:  # [OURS] low-dim mode has no encoder optimizer
++                self.encoder_scheduler = torch.optim.lr_scheduler.LinearLR(
++                    self.encoder_opt, start_factor=critic_start_factor, total_iters=self.cfg.lr_warmup_steps
++                )
+             self.critic_scheduler = torch.optim.lr_scheduler.LinearLR(
+                 self.critic_opt, start_factor=critic_start_factor, total_iters=self.cfg.lr_warmup_steps
+             )
+@@ -217,6 +235,8 @@
+         direct env observations during evaluation) we assume it is properly
+         normalised.
+         """
++        if self.lowdim:  # [OURS] no image feature: empty [B, 0] tensor (actor/critic ignore it in low-dim mode)
++            return obs["observation.state"].new_zeros((obs["observation.state"].shape[0], 0))
+         feats = []
+         for cam_idx, cam_name in enumerate(self.rl_cameras):
+             data = obs[cam_name]
+@@ -240,7 +260,9 @@
+ 
+     def _maybe_unsqueeze_(self, obs):
+         should_unsqueeze = False
+-        if obs[self.rl_cameras[0]].dim() == 3:
++        if self.lowdim:  # [OURS] unbatched low-dim obs: observation.state is 1-D
++            should_unsqueeze = obs["observation.state"].dim() == 1
++        elif obs[self.rl_cameras[0]].dim() == 3:
+             should_unsqueeze = True
+ 
+         if should_unsqueeze:
+@@ -297,6 +319,9 @@
+         else:
+             action = dist.sample(clip=clip)
+ 
++        if self.residual_action_mask is not None:  # [OURS] masked dims get exactly 0 residual (incl. noise)
++            action = action * self.residual_action_mask
++
+         return action
+ 
+     def update_critic(
+@@ -403,20 +428,25 @@
+             metrics["train/importance_weights_max"] = importance_weights.max().item()
+ 
+         # Zero gradients
+-        self.encoder_opt.zero_grad(set_to_none=True)
++        if self.encoder_opt is not None:  # [OURS] (low-dim mode has no encoder)
++            self.encoder_opt.zero_grad(set_to_none=True)
+         self.critic_opt.zero_grad(set_to_none=True)
+ 
+         critic_loss.backward(retain_graph=True)
+ 
+         # Gradient clipping
+-        encoder_grad_norm = torch.nn.utils.clip_grad_norm_(self.encoders.parameters(), self.cfg.critic_grad_clip_norm)
++        if self.encoder_opt is not None:  # [OURS]
++            encoder_grad_norm = torch.nn.utils.clip_grad_norm_(
++                self.encoders.parameters(), self.cfg.critic_grad_clip_norm
++            )
++            metrics["train/encoder_grad_norm"] = encoder_grad_norm.item()
+         critic_grad_norm = torch.nn.utils.clip_grad_norm_(self.critic.parameters(), self.cfg.critic_grad_clip_norm)
+ 
+         # Store gradient norms for logging
+-        metrics["train/encoder_grad_norm"] = encoder_grad_norm.item()
+         metrics["train/critic_grad_norm"] = critic_grad_norm.item()
+ 
+-        self.encoder_opt.step()
++        if self.encoder_opt is not None:  # [OURS]
++            self.encoder_opt.step()
+         self.critic_opt.step()
+ 
+         return metrics
+--- a/resfit/rl_finetuning/off_policy/rl/actor.py
++++ b/resfit/rl_finetuning/off_policy/rl/actor.py
+@@ -2,6 +2,10 @@
+ 
+ # SPDX-License-Identifier: CC-BY-NC-4.0
+ 
++# Modified by octo_libero/residual (2026-11-21) from amazon-far/residual-offpolicy-rl @ 66262b06: low-dim mode
++# (repr_dim == 0): no image-feature compression layer; the policy MLP sees cat(observation.state, base_action) only.
++# Edits are marked "[OURS]". See residual/README.md and PORT_DIFF.patch.
++
+ import torch
+ from torch import nn
+ 
+@@ -77,7 +81,10 @@
+             # The residual actor takes the base action as input alongside the state
+             self.prop_dim += action_dim
+ 
+-        if cfg.spatial_emb > 0:
++        if repr_dim == 0:  # [OURS] low-dim mode: no image feature to compress
++            self.compress = None
++            policy_in_dim = 0
++        elif cfg.spatial_emb > 0:
+             assert cfg.spatial_emb > 1, "this is the dimension"
+             self.compress = SpatialEmb(
+                 num_patch=repr_dim // patch_repr_dim,
+@@ -122,7 +129,9 @@
+             intermediate_init = "orthogonal"
+ 
+         # Initialize compression layers
+-        if cfg.orth:
++        if self.compress is None:  # [OURS] low-dim mode
++            pass
++        elif cfg.orth:
+             # Backward compatibility: use existing orthogonal initialization
+             self.compress.apply(utils.orth_weight_init)
+         else:
+@@ -148,14 +157,18 @@
+                 )
+ 
+     def forward(self, obs: dict[str, torch.Tensor], std: float):
+-        if isinstance(self.compress, SpatialEmb):
++        if self.compress is None:  # [OURS] low-dim mode: no image feature
++            all_input = []
++        elif isinstance(self.compress, SpatialEmb):
+             assert not self.residual_actor, "Not implemented"
+             feat = self.compress.forward(obs["feat"], obs["observation.state"])
++            all_input = [feat]
+         else:
+             feat = obs["feat"].flatten(1, -1)
+             feat = self.compress(feat)
++            all_input = [feat]
+ 
+-        all_input = [feat]
++        # (original: all_input = [feat])
+         if self.prop_dim > 0:
+             prop = obs["observation.state"]
+             all_input.append(prop)
+--- a/resfit/rl_finetuning/off_policy/rl/critic.py
++++ b/resfit/rl_finetuning/off_policy/rl/critic.py
+@@ -2,6 +2,10 @@
+ 
+ # SPDX-License-Identifier: CC-BY-NC-4.0
+ 
++# Modified by octo_libero/residual (2026-11-21) from amazon-far/residual-offpolicy-rl @ 66262b06: low-dim mode
++# (repr_dim == 0 -> num_patch == 0): SpatialEmbQEnsemble skips the shared spatial-embedding trunk and feeds
++# cat(observation.state, action) straight into the (unchanged) vmap-ed ensemble of heads. Edits marked "[OURS]".
++
+ from __future__ import annotations
+ 
+ import math
+@@ -264,7 +268,7 @@
+         # Build an ensemble that shares the spatial trunk and owns K independent heads
+         self.q_ensemble = SpatialEmbQEnsemble(
+             fuse_patch=cfg.fuse_patch,
+-            num_patch=repr_dim // patch_repr_dim,
++            num_patch=repr_dim // patch_repr_dim if patch_repr_dim > 0 else 0,  # [OURS] 0 = low-dim mode
+             patch_dim=patch_repr_dim,
+             emb_dim=cfg.spatial_emb,
+             prop_dim=prop_dim,
+@@ -495,27 +499,33 @@
+     ):
+         super().__init__()
+ 
+-        # Trunk (shared across heads)
+-        if fuse_patch:
+-            proj_in_dim = num_patch + action_dim + prop_dim
+-            num_proj = patch_dim
+-        else:
+-            proj_in_dim = patch_dim + action_dim + prop_dim
+-            num_proj = num_patch
+-
+         self.fuse_patch = fuse_patch
+         self.patch_dim = patch_dim
+         self.prop_dim = prop_dim
+         self.action_dim = action_dim
++        self.lowdim = num_patch == 0  # [OURS]
+ 
+-        # Build input projection layers
+-        input_layers = [nn.Linear(proj_in_dim, emb_dim)]
+-        if use_layer_norm:
+-            input_layers.append(nn.LayerNorm(emb_dim))
+-        input_layers.append(nn.ReLU(inplace=True))
+-        self.input_proj = nn.Sequential(*input_layers)
+-        self.weight = nn.Parameter(torch.zeros(1, num_proj, emb_dim))
+-        nn.init.normal_(self.weight)
++        if self.lowdim:  # [OURS] no image patches -> no spatial-embedding trunk
++            self.input_proj = None
++            self.weight = None
++            emb_dim = 0
++        else:
++            # Trunk (shared across heads)
++            if fuse_patch:
++                proj_in_dim = num_patch + action_dim + prop_dim
++                num_proj = patch_dim
++            else:
++                proj_in_dim = patch_dim + action_dim + prop_dim
++                num_proj = num_patch
++
++            # Build input projection layers
++            input_layers = [nn.Linear(proj_in_dim, emb_dim)]
++            if use_layer_norm:
++                input_layers.append(nn.LayerNorm(emb_dim))
++            input_layers.append(nn.ReLU(inplace=True))
++            self.input_proj = nn.Sequential(*input_layers)
++            self.weight = nn.Parameter(torch.zeros(1, num_proj, emb_dim))
++            nn.init.normal_(self.weight)
+ 
+         # vmap-based heads for efficient batched computation
+         self.num_heads = num_heads
+@@ -550,9 +560,13 @@
+                                 utils.orth_weight_init(param[h])
+ 
+     def extra_repr(self) -> str:
++        if self.lowdim:  # [OURS]
++            return f"heads: {self.num_heads}, low-dim (no spatial trunk)"
+         return f"heads: {self.num_heads}, weight: nn.Parameter ({self.weight.size()})"
+ 
+     def _compute_trunk(self, feat: torch.Tensor, prop: torch.Tensor, action: torch.Tensor) -> torch.Tensor:
++        if self.lowdim:  # [OURS] same (prop, action) order as the image case's cat((z, prop, action))
++            return torch.cat((prop, action), dim=-1)
+         assert feat.size(-1) == self.patch_dim, "are you using CNN, need flatten&transpose"
+         if self.fuse_patch:
+             feat = feat.transpose(1, 2)
+--- a/resfit/rl_finetuning/utils/checkpoint.py
++++ b/resfit/rl_finetuning/utils/checkpoint.py
+@@ -4,6 +4,9 @@
+ 
+ """Utilities for loading and saving model checkpoints."""
+ 
++# Modified by octo_libero/residual (2026-11-21) from amazon-far/residual-offpolicy-rl @ 66262b06: save_checkpoint
++# tolerates agent.encoder_opt is None (low-dim mode). Edit marked "[OURS]".
++
+ from __future__ import annotations
+ 
+ import tempfile
+@@ -99,7 +102,8 @@
+     optimizer_state_dict = {
+         "actor_opt": agent.actor_opt.state_dict(),
+         "critic_opt": agent.critic_opt.state_dict(),
+-        "encoder_opt": agent.encoder_opt.state_dict(),
++        # [OURS] encoder_opt is None in low-dim mode (q_agent.py)
++        "encoder_opt": agent.encoder_opt.state_dict() if agent.encoder_opt is not None else None,
+     }
+     scheduler_state_dict = {}
+     if hasattr(agent, "actor_scheduler") and agent.actor_scheduler is not None:

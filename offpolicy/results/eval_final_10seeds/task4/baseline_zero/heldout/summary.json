@@ -1,0 +1,74 @@
+{
+ "task_id": 4,
+ "scenes": "heldout",
+ "seeds": {
+  "0": {
+   "successes": 3,
+   "trials": 15,
+   "success_rate": 0.2
+  },
+  "1": {
+   "successes": 5,
+   "trials": 15,
+   "success_rate": 0.3333333333333333
+  },
+  "2": {
+   "successes": 5,
+   "trials": 15,
+   "success_rate": 0.3333333333333333
+  },
+  "3": {
+   "successes": 5,
+   "trials": 15,
+   "success_rate": 0.3333333333333333
+  },
+  "4": {
+   "successes": 5,
+   "trials": 15,
+   "success_rate": 0.3333333333333333
+  },
+  "5": {
+   "successes": 6,
+   "trials": 15,
+   "success_rate": 0.4
+  },
+  "6": {
+   "successes": 6,
+   "trials": 15,
+   "success_rate": 0.4
+  },
+  "7": {
+   "successes": 4,
+   "trials": 15,
+   "success_rate": 0.26666666666666666
+  },
+  "8": {
+   "successes": 7,
+   "trials": 15,
+   "success_rate": 0.4666666666666667
+  },
+  "9": {
+   "successes": 6,
+   "trials": 15,
+   "success_rate": 0.4
+  }
+ },
+ "mode": "zero_residual",
+ "deterministic_residual": true,
+ "action_scale": 0.1,
+ "split": "/scratch/mganapa3/octo_libero/residual/split.json",
+ "split_generated": false,
+ "residual_dims": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0
+ ],
+ "fixture_state": true,
+ "privileged_state_note": "FX variant: state includes top-drawer slide + cabinet base xyz",
+ "mean_success_rate": 0.3466666666666667,
+ "std_over_seeds": 0.07568616162633957
+}

@@ -1,0 +1,167 @@
+PPO residual checkpoints (item 2). Not included in the zip: they are on ASU Sol, user aviswa30.
+Measured on Sol on Sat Dec 5 2026 (sol-login05). Each checkpoint is about 1.8 MB, well under the 100 MB limit.
+
+Contents of each checkpoint: the actor (residual policy) and critic MLPs, the Adam optimizer state, the observation-normalizer
+statistics, and the update / step / episode counters and RNG state. The frozen Octo-Small model is NOT included: it is the
+teammate's fine-tuned checkpoint, /scratch/aviswa30/octo_runs/libero_spatial_octo_small (step 50000).
+ckpt_latest.pt = the final checkpoint (written when training ended). Every reported number uses it. ckpt_final.pt is the same size
+and sits in the same folder (only ckpt_latest.pt was hashed). Each run folder also holds 31 snapshots (ckpt_NNNNN.pt, every 25 PPO
+updates), args.json, train_log.csv and episodes.csv; the folder totals 59 MB per run.
+
+Run                                   Final checkpoint                                                                 Bytes      SHA-256                                                            Result (all 50 starts)
+Task 4, alpha 0.1                     /scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_latest.pt        1847533    7c69d6e2a1b76a7be2765ece5a633afee9041e0338c70b1e2bb71f7f1791f89f   46.2 -> 56.6
+Task 9, alpha 0.1                     /scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_latest.pt        1847533    c41d4c026e04fa4311f006eb178da346abd5896255cf03ca09e8404441f651bd   61.6 -> 72.2
+Task 7, alpha 0.05 + penalty (final)  /scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_latest.pt   1847597    47f89c99cda856ddd2796ea4417377add71d5832dc2d7faf9bd7301ab38d90f1   74.6 -> 74.2
+Task 7, alpha 0.1                     /scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_latest.pt        1847533    bc0f4c828f9be16b4f0e5104f66c3096790ede2e58809edf68fbff05618ac73b   74.6 -> 66.2
+
+Run folder sizes: 59 MB each (/scratch/aviswa30/residual_rl/runs/<run>/).
+Training length (from train_log.csv): 782 PPO updates / 1,601,536 env steps (tasks 4 and 7); 775 updates / 1,587,200 env steps (task 9).
+
+Full listing of every .pt file with its size, as produced on Sol:
+# PPO residual checkpoints on Sol (sol-login05, Sat Dec  5 09:47:51 MST 2026)
+# Final checkpoint of each run = ckpt_latest.pt (written at the end of training; used for every reported number).
+# ckpt_NNNNN.pt = snapshots every 25 updates.
+
+## res_task04_a0.1_s0_rand   (total 59M)
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00025.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00050.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00075.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00100.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00125.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00150.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00175.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00200.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00225.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00250.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00275.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00300.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00325.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00350.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00375.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00400.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00425.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00450.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00475.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00500.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00525.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00550.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00575.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00600.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00625.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00650.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00675.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00700.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00725.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00750.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_00775.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_final.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task04_a0.1_s0_rand/ckpt_latest.pt
+sha256(ckpt_latest.pt) 7c69d6e2a1b76a7be2765ece5a633afee9041e0338c70b1e2bb71f7f1791f89f
+
+## res_task09_a0.1_s0_rand   (total 59M)
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00025.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00050.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00075.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00100.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00125.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00150.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00175.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00200.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00225.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00250.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00275.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00300.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00325.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00350.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00375.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00400.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00425.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00450.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00475.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00500.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00525.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00550.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00575.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00600.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00625.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00650.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00675.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00700.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00725.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00750.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_00775.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_final.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task09_a0.1_s0_rand/ckpt_latest.pt
+sha256(ckpt_latest.pt) c41d4c026e04fa4311f006eb178da346abd5896255cf03ca09e8404441f651bd
+
+## res_task07_a0.05_s0_rand_pen   (total 59M)
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00025.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00050.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00075.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00100.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00125.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00150.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00175.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00200.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00225.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00250.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00275.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00300.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00325.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00350.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00375.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00400.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00425.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00450.pt
+1847661 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00475.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00500.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00525.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00550.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00575.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00600.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00625.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00650.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00675.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00700.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00725.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00750.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_00775.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_final.pt
+1847597 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.05_s0_rand_pen/ckpt_latest.pt
+sha256(ckpt_latest.pt) 47f89c99cda856ddd2796ea4417377add71d5832dc2d7faf9bd7301ab38d90f1
+
+## res_task07_a0.1_s0_rand   (total 59M)
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00025.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00050.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00075.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00100.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00125.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00150.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00175.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00200.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00225.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00250.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00275.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00300.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00325.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00350.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00375.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00400.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00425.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00450.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00475.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00500.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00525.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00550.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00575.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00600.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00625.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00650.pt
+1847469 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00675.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00700.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00725.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00750.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_00775.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_final.pt
+1847533 bytes	/scratch/aviswa30/residual_rl/runs/res_task07_a0.1_s0_rand/ckpt_latest.pt
+sha256(ckpt_latest.pt) bc0f4c828f9be16b4f0e5104f66c3096790ede2e58809edf68fbff05618ac73b

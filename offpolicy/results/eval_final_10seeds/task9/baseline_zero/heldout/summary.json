@@ -1,0 +1,72 @@
+{
+ "task_id": 9,
+ "scenes": "heldout",
+ "seeds": {
+  "0": {
+   "successes": 9,
+   "trials": 15,
+   "success_rate": 0.6
+  },
+  "1": {
+   "successes": 9,
+   "trials": 15,
+   "success_rate": 0.6
+  },
+  "2": {
+   "successes": 9,
+   "trials": 15,
+   "success_rate": 0.6
+  },
+  "3": {
+   "successes": 11,
+   "trials": 15,
+   "success_rate": 0.7333333333333333
+  },
+  "4": {
+   "successes": 10,
+   "trials": 15,
+   "success_rate": 0.6666666666666666
+  },
+  "5": {
+   "successes": 7,
+   "trials": 15,
+   "success_rate": 0.4666666666666667
+  },
+  "6": {
+   "successes": 7,
+   "trials": 15,
+   "success_rate": 0.4666666666666667
+  },
+  "7": {
+   "successes": 8,
+   "trials": 15,
+   "success_rate": 0.5333333333333333
+  },
+  "8": {
+   "successes": 8,
+   "trials": 15,
+   "success_rate": 0.5333333333333333
+  },
+  "9": {
+   "successes": 7,
+   "trials": 15,
+   "success_rate": 0.4666666666666667
+  }
+ },
+ "mode": "zero_residual",
+ "deterministic_residual": true,
+ "action_scale": 0.1,
+ "split": "/scratch/mganapa3/octo_libero/residual/split.json",
+ "split_generated": false,
+ "residual_dims": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0
+ ],
+ "mean_success_rate": 0.5666666666666667,
+ "std_over_seeds": 0.09026709338484398
+}

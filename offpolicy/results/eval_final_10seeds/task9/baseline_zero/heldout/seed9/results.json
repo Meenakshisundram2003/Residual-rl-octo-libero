@@ -1,0 +1,122 @@
+{
+ "task_suite": "libero_spatial",
+ "seed": 9,
+ "checkpoint_dir": "/scratch/mganapa3/octo_runs/libero_spatial_octo_small",
+ "checkpoint_step": 50000,
+ "window_size": 1,
+ "action_horizon": 4,
+ "exec_horizon": 4,
+ "num_trials_per_task": 15,
+ "max_steps": 220,
+ "num_settle_steps": 10,
+ "resolution": 256,
+ "image_transform": "rot180",
+ "started": "2026-11-23T00:41:21.445786",
+ "tasks": {
+  "9": {
+   "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+   "successes": 7,
+   "trials": 15,
+   "success_rate": 0.4666666666666667,
+   "episodes": [
+    {
+     "trial": 1,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 4,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 6,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 13,
+     "success": true,
+     "steps": 123
+    },
+    {
+     "trial": 14,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 17,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 25,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 28,
+     "success": true,
+     "steps": 140
+    },
+    {
+     "trial": 30,
+     "success": true,
+     "steps": 137
+    },
+    {
+     "trial": 31,
+     "success": true,
+     "steps": 129
+    },
+    {
+     "trial": 34,
+     "success": true,
+     "steps": 116
+    },
+    {
+     "trial": 46,
+     "success": true,
+     "steps": 133
+    },
+    {
+     "trial": 47,
+     "success": false,
+     "steps": 220
+    },
+    {
+     "trial": 48,
+     "success": true,
+     "steps": 132
+    },
+    {
+     "trial": 49,
+     "success": false,
+     "steps": 220
+    }
+   ]
+  }
+ },
+ "overall_success_rate": 0.4666666666666667,
+ "overall_successes": 7,
+ "overall_trials": 15,
+ "finished": "2026-11-23T00:41:59.498678",
+ "wall_time_s": 38.05286765098572,
+ "residual": {
+  "mode": "zero_residual",
+  "deterministic_residual": true,
+  "action_scale": 0.1,
+  "scenes": "heldout",
+  "split": "/scratch/mganapa3/octo_libero/residual/split.json",
+  "split_generated": false,
+  "residual_dims": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ }
+}

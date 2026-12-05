@@ -1,0 +1,116 @@
+job 2172866 on sg047 at Sat Nov 21 17:55:35 MST 2026 -> runs/res_task09_a0.1_s0_rand
+[run] node sg047  CUDA_VISIBLE_DEVICES=0
+WARNING: overwriting environment variables set in the machine
+overwriting variable ['LIBERO_CONFIG_PATH', 'MUJOCO_GL']
+[run] EGL: default device works
+[server] loaded /scratch/aviswa30/octo_runs/libero_spatial_octo_small step=50000 window_size=1 action_horizon=4 pad_to=16
+[server] READY on localhost:20783
+task 9: training on 35 init states
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[Warning]: datasets path /scratch/aviswa30/LIBERO/libero/libero/../datasets does not exist!
+training on freshly randomised scenes (no fixed init states); all 50 benchmark states stay unseen
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+[robosuite WARNING] To setup, run: python /scratch/aviswa30/envs/libero/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+resumed from update 720, env step 1474560
+upd 721 steps 1476608 succ 1.000 (13 eps) |res| 0.0547 kl 0.0107 25s
+upd 722 steps 1478656 succ 0.857 (14 eps) |res| 0.0534 kl 0.0111 36s
+upd 723 steps 1480704 succ 0.875 (16 eps) |res| 0.0529 kl 0.0117 39s
+upd 724 steps 1482752 succ 0.938 (16 eps) |res| 0.0526 kl 0.0118 40s
+upd 725 steps 1484800 succ 1.000 (11 eps) |res| 0.0509 kl 0.0133 31s
+upd 726 steps 1486848 succ 0.643 (14 eps) |res| 0.0523 kl 0.0122 35s
+upd 727 steps 1488896 succ 0.778 (18 eps) |res| 0.0528 kl 0.0114 42s
+upd 728 steps 1490944 succ 0.895 (19 eps) |res| 0.0521 kl 0.0106 45s
+upd 729 steps 1492992 succ 0.846 (13 eps) |res| 0.0522 kl 0.0114 37s
+upd 730 steps 1495040 succ 0.765 (17 eps) |res| 0.0532 kl 0.0163 40s
+upd 731 steps 1497088 succ 0.933 (15 eps) |res| 0.0527 kl 0.0136 40s
+upd 732 steps 1499136 succ 0.800 (15 eps) |res| 0.0531 kl 0.0107 39s
+upd 733 steps 1501184 succ 0.857 (14 eps) |res| 0.0530 kl 0.0126 37s
+upd 734 steps 1503232 succ 0.833 (12 eps) |res| 0.0523 kl 0.0177 35s
+upd 735 steps 1505280 succ 0.778 (18 eps) |res| 0.0529 kl 0.0129 44s
+upd 736 steps 1507328 succ 0.833 (18 eps) |res| 0.0532 kl 0.0100 42s
+upd 737 steps 1509376 succ 0.882 (17 eps) |res| 0.0539 kl 0.0154 40s
+upd 738 steps 1511424 succ 1.000 (17 eps) |res| 0.0541 kl 0.0113 41s
+upd 739 steps 1513472 succ 0.929 (14 eps) |res| 0.0526 kl 0.0136 38s
+upd 740 steps 1515520 succ 0.765 (17 eps) |res| 0.0547 kl 0.0111 41s
+upd 741 steps 1517568 succ 1.000 (13 eps) |res| 0.0527 kl 0.0143 36s
+upd 742 steps 1519616 succ 0.824 (17 eps) |res| 0.0526 kl 0.0104 39s
+upd 743 steps 1521664 succ 0.923 (13 eps) |res| 0.0511 kl 0.0113 38s
+upd 744 steps 1523712 succ 0.667 (18 eps) |res| 0.0524 kl 0.0138 38s
+upd 745 steps 1525760 succ 0.812 (16 eps) |res| 0.0527 kl 0.0154 42s
+upd 746 steps 1527808 succ 0.692 (13 eps) |res| 0.0521 kl 0.0146 36s
+upd 747 steps 1529856 succ 0.750 (16 eps) |res| 0.0535 kl 0.0106 39s
+upd 748 steps 1531904 succ 0.875 (16 eps) |res| 0.0537 kl 0.0146 39s
+upd 749 steps 1533952 succ 0.929 (14 eps) |res| 0.0529 kl 0.0151 36s
+upd 750 steps 1536000 succ 0.800 (15 eps) |res| 0.0539 kl 0.0134 37s
+upd 751 steps 1538048 succ 0.750 (16 eps) |res| 0.0545 kl 0.0127 39s
+upd 752 steps 1540096 succ 0.769 (13 eps) |res| 0.0533 kl 0.0120 35s
+upd 753 steps 1542144 succ 0.800 (20 eps) |res| 0.0546 kl 0.0146 41s
+upd 754 steps 1544192 succ 1.000 (15 eps) |res| 0.0546 kl 0.0102 37s
+upd 755 steps 1546240 succ 0.812 (16 eps) |res| 0.0550 kl 0.0123 39s
+upd 756 steps 1548288 succ 0.929 (14 eps) |res| 0.0533 kl 0.0151 38s
+upd 757 steps 1550336 succ 0.812 (16 eps) |res| 0.0540 kl 0.0109 39s
+upd 758 steps 1552384 succ 0.750 (12 eps) |res| 0.0533 kl 0.0153 35s
+upd 759 steps 1554432 succ 0.706 (17 eps) |res| 0.0538 kl 0.0103 42s
+upd 760 steps 1556480 succ 0.947 (19 eps) |res| 0.0537 kl 0.0157 41s
+upd 761 steps 1558528 succ 0.882 (17 eps) |res| 0.0538 kl 0.0153 41s
+upd 762 steps 1560576 succ 0.867 (15 eps) |res| 0.0543 kl 0.0100 38s
+upd 763 steps 1562624 succ 0.846 (13 eps) |res| 0.0529 kl 0.0146 34s
+upd 764 steps 1564672 succ 0.882 (17 eps) |res| 0.0533 kl 0.0102 40s
+upd 765 steps 1566720 succ 0.867 (15 eps) |res| 0.0538 kl 0.0134 38s
+upd 766 steps 1568768 succ 0.882 (17 eps) |res| 0.0537 kl 0.0150 42s
+upd 767 steps 1570816 succ 0.667 (15 eps) |res| 0.0534 kl 0.0119 37s
+upd 768 steps 1572864 succ 0.882 (17 eps) |res| 0.0539 kl 0.0131 39s
+upd 769 steps 1574912 succ 0.857 (14 eps) |res| 0.0529 kl 0.0102 38s
+upd 770 steps 1576960 succ 0.800 (15 eps) |res| 0.0529 kl 0.0141 37s
+upd 771 steps 1579008 succ 0.923 (13 eps) |res| 0.0524 kl 0.0118 34s
+upd 772 steps 1581056 succ 0.750 (16 eps) |res| 0.0537 kl 0.0103 37s
+upd 773 steps 1583104 succ 0.917 (12 eps) |res| 0.0530 kl 0.0122 34s
+upd 774 steps 1585152 succ 0.722 (18 eps) |res| 0.0531 kl 0.0146 44s
+upd 775 steps 1587200 succ 0.789 (19 eps) |res| 0.0542 kl 0.0143 44s
+[2026-11-21T18:35:34.708] error: *** JOB 2172866 ON sg047 CANCELLED AT 2026-11-21T18:35:34 DUE to SIGNAL Terminated ***

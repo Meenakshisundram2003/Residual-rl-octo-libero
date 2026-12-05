@@ -1,0 +1,42 @@
+# Buffer-save fix for train_fx.py (NOT APPLIED). Replay buffer -> new rb_<step>_<ns> dir, latest.pt records it and is renamed last,
+# old buffer dirs deleted afterwards; load() falls back to the legacy ckpt/rb. Apply from residual/: patch -p1 < patches/buffer_save_fix_train_fx.patch
+--- a/train_fx.py	2026-11-22 18:51:45.306552266 -0700
++++ b/train_fx.py	2026-11-22 18:51:45.337552610 -0700
+@@ -68,16 +68,21 @@
+     os.makedirs(ck, exist_ok=True)
+     tmp = os.path.join(ck, "latest.pt.tmp")
+     st = lr.standardizer
++    # [buffer-save fix] Write the replay buffer to a NEW, uniquely named dir first; latest.pt records that name and is
++    # renamed into place last; older buffer dirs are deleted only after that. A kill at any point therefore leaves
++    # latest.pt (old or new) together with the complete buffer dir it names.
++    rb_name = f"rb_{lr.global_step:09d}_{time.time_ns()}"
++    rb_tmp, rb_dir = os.path.join(ck, rb_name + ".tmp"), os.path.join(ck, rb_name)
++    lr.rb.dumps(rb_tmp)  # what optimized_replay_buffer_dumps wraps (hugging_face.py:112)
++    os.replace(rb_tmp, rb_dir)
+     save_checkpoint(lr.agent, tmp, lr.global_step, config=cfg,  # utils/checkpoint.py:71-131 (repo)
+                     actor_updates=lr.actor_updates, num_updates=lr.num_updates, counters=counters, split=split_info,
+                     standardizer={"mean": st._mean.cpu(), "std": st._std.cpu(), "min_std": st.min_std},
+-                    rng=rng_state(env), obs_config=obs_config)
+-    rb_tmp, rb_dir = os.path.join(ck, "rb.tmp"), os.path.join(ck, "rb")
+-    shutil.rmtree(rb_tmp, ignore_errors=True)
+-    lr.rb.dumps(rb_tmp)  # what optimized_replay_buffer_dumps wraps (hugging_face.py:112)
+-    shutil.rmtree(rb_dir, ignore_errors=True)
+-    os.replace(rb_tmp, rb_dir)
+-    os.replace(tmp, os.path.join(ck, "latest.pt"))  # checkpoint is valid only once both are in place
++                    rb_dir=rb_name, rng=rng_state(env), obs_config=obs_config)
++    os.replace(tmp, os.path.join(ck, "latest.pt"))  # atomic: the checkpoint now points at rb_name
++    for old in os.listdir(ck):  # garbage-collect older / half-written buffer dirs (incl. the legacy "rb", "rb.tmp")
++        if (old == "rb" or old.startswith("rb.") or old.startswith("rb_")) and old != rb_name:
++            shutil.rmtree(os.path.join(ck, old), ignore_errors=True)
+     print(f"[ckpt] saved step {lr.global_step} -> {ck}", flush=True)
+ 
+ 
+@@ -93,7 +98,7 @@
+     lr.standardizer = StateStandardizer(s["mean"], s["std"], min_std=s["min_std"], device=lr.device)
+     lr.global_step, lr.actor_updates, lr.num_updates = d["global_step"], d["actor_updates"], d["num_updates"]
+     lr.rb.sampler._empty()  # as train_residual_td3.py:456 before loads
+-    lr.rb.loads(os.path.join(ck, "rb"))
++    lr.rb.loads(os.path.join(ck, d.get("rb_dir", "rb")))  # [buffer-save fix] legacy checkpoints: "rb"
+     lr.nstep.reset()  # episodes restart after resume: start fresh n-step windows (nothing wrong is stored)
+     r = d["rng"]
+     random.setstate(r["python"])
