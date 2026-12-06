@@ -86,4 +86,4 @@ Training was run on ASU's Sol cluster. The Slurm scripts and conda environment f
 
 ## Licence and credits
 
-Our code is MIT-licensed (`LICENSE`); see `NOTICE.md` for the exceptions. The PPO code derives from the ResiP reference implementation (MIT). The off-policy code derives in part from the ResFiT reference implementation (CC BY-NC 4.0), so those files are for non-commercial use.
+See `NOTICE.md`. The off-policy code derives in part from the ResFiT reference implementation (CC BY-NC 4.0), so those files are for non-commercial use.
