@@ -74,8 +74,8 @@ Training was run on ASU's Sol cluster. The Slurm scripts and conda environment f
 
 ## Checkpoints
 
-- PPO residual policies (four runs, about 1.8 MB each): `ppo/checkpoints/` [TODO: copy `ckpt_latest.pt` from Abhinav; SHA-256 sums are in `ppo/checkpoints_list.txt`].
-- Off-policy residual policies (about 218 MB each, with critics and optimizer state) and the fine-tuned Octo checkpoint (546 MB) are not in this repository: [TODO: link, or state "available on request"].
+- PPO residual policies: `ppo/checkpoints/` holds the four final checkpoints (`ckpt_latest.pt`, about 1.8 MB each: actor, critic, optimizer and normalizer state) for task 4, task 9, task 7 (final, alpha 0.05 with penalty) and task 7 (alpha 0.1). `ppo/checkpoints/SHA256SUMS` lists their hashes (`cd ppo && sha256sum -c checkpoints/SHA256SUMS`).
+- Off-policy residual policies (about 218 MB each, with critics and optimizer state) and the fine-tuned Octo checkpoint (546 MB) are too large for this repository and are available on request. The reproduction script does not need them.
 
 ## Limitations
 
@@ -86,4 +86,4 @@ Training was run on ASU's Sol cluster. The Slurm scripts and conda environment f
 
 ## Licence and credits
 
-See `NOTICE.md`. The off-policy code derives in part from the ResFiT reference implementation (CC BY-NC 4.0), so those files are for non-commercial use.
+Our code is MIT-licensed (`LICENSE`); see `NOTICE.md` for the exceptions. The PPO code derives from the ResiP reference implementation (MIT). The off-policy code derives in part from the ResFiT reference implementation (CC BY-NC 4.0), so those files are for non-commercial use.
